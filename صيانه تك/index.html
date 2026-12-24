@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صيانة تك - منصة الصيانة المنزلية</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- خلفية متحركة معبرة عن الصيانة والخدمات المنزلية -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-1"></span>
+    <span class="ambient-orb orb-2"></span>
+    <span class="ambient-orb orb-3"></span>
+    <div class="ambient-grid"></div>
+    <i class="fa-solid fa-wrench ambient-glyph glyph-1"></i>
+    <i class="fa-solid fa-bolt ambient-glyph glyph-2"></i>
+    <i class="fa-regular fa-snowflake ambient-glyph glyph-3"></i>
+    <i class="fa-solid fa-screwdriver-wrench ambient-glyph glyph-4"></i>
+    <i class="fa-solid fa-faucet-drip ambient-glyph glyph-5"></i>
+    <i class="fa-solid fa-gears ambient-glyph glyph-6"></i>
+  </div>
+
+  <!-- الهيدر: شعار المنصة كرابط وزر المود والترجمة وتسجيل الدخول -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" id="brandResetLink" class="brand-link" aria-label="العودة إلى بداية صفحة صيانة تك">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <i class="fa-solid fa-wrench"></i>
+          </div>
+          <div class="brand-text">
+            <h1 class="brand-name" id="brandNameTitle">
+              <span id="brandPartOne">صيانة</span>
+              <span id="brandPartTwo">تك</span>
+            </h1>
+            <p class="brand-tag">FixIt Solutions</p>
+          </div>
+        </div>
+      </a>
+
+      <div class="header-auth-area">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle theme mode" title="Toggle Dark / Light Mode">
+          <i id="themeToggleIcon" class="fa-solid fa-sun" aria-hidden="true"></i>
+          <span id="themeToggleText">Light Mode</span>
+        </button>
+
+        <button type="button" id="langToggleBtn" class="lang-toggle-btn" aria-label="Switch language" title="Switch Arabic / English">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          <span id="langToggleText">EN</span>
+        </button>
+
+        <span id="currentUserBadge" class="user-session-badge" hidden></span>
+        <button type="button" id="openLoginBtn" class="role-btn active">
+          <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
+          <span id="loginBtnText">تسجيل الدخول</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+
+    <!-- ================= 1. واجهة العميل ================= -->
+    <section id="clientSection" class="client-page" aria-label="لوحة العميل">
+
+      <!-- بانر ترحيبي علوي (Hero) -->
+      <div class="glass hero-card">
+        <span class="hero-badge">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <span>أفضل الفنيين المعتمدين لخدمتك</span>
+        </span>
+
+        <h2 class="hero-title">
+          عندك حاجة باظت في البيت؟
+          <span class="hero-highlight">صور العطل وسيب الباقي علينا!</span>
+        </h2>
+
+        <p class="hero-desc">
+          منصة "صيانة تك" بتوصلك بـ أشطر الفنيين المعتمدين لصيانة الأجهزة الكهربائية، الأثاث، السباكة والتكييفات. ارفع صورة المشكلة واستقبل عروض أسعار فورية.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" id="heroOrderBtn" class="hero-btn-primary">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            <span>اطلب صيانة الآن</span>
+          </button>
+          <button type="button" id="howItWorksBtn" class="hero-btn-secondary">
+            <i class="fa-regular fa-circle-question" aria-hidden="true"></i>
+            <span>كيف تعمل المنصة؟</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- مجالات الصيانة المتاحة -->
+      <div class="glass categories-card">
+        <h2 class="section-heading">
+          <i class="fa-solid fa-layer-group heading-icon" aria-hidden="true"></i>
+          <span>مجالات الصيانة المتاحة</span>
+        </h2>
+
+        <div class="category-grid" role="group" aria-label="مجالات الصيانة المتاحة">
+          <a href="category_details_aghza.html">
+            <button type="button" class="cat-card" data-category="أجهزة كهربائية" data-theme="blue">
+              <span class="cat-icon" aria-hidden="true"><i class="fa-solid fa-tv"></i></span>
+              <strong class="cat-title">أجهزة كهربائية</strong>
+              <span class="cat-sub">شاشات، غسالات، ثلاجات</span>
+            </button>
+          </a>
+          <a href="category_details_asas.html">
+            <button type="button" class="cat-card" data-category="أثاث منزل وتجارة" data-theme="amber">
+              <span class="cat-icon" aria-hidden="true"><i class="fa-solid fa-couch"></i></span>
+              <strong class="cat-title">أثاث منزل ونجارة</strong>
+              <span class="cat-sub">تفكيك، تركيب، إصلاح، تلميع/دهان</span>
+            </button>
+          </a>
+          <a href="category_details_takefat.html">
+            <button type="button" class="cat-card" data-category="تكييفات وتبريد" data-theme="cyan">
+              <span class="cat-icon" aria-hidden="true"><i class="fa-regular fa-snowflake"></i></span>
+              <strong class="cat-title">تكييفات وتبريد</strong>
+              <span class="cat-sub">تنظيف، شحن فريون، صيانة</span>
+            </button>
+          </a>
+          <a href="category_details_sbaka.html">
+            <button type="button" class="cat-card" data-category="سباكة وصحي" data-theme="teal">
+              <span class="cat-icon" aria-hidden="true"><i class="fa-solid fa-faucet-drip"></i></span>
+              <strong class="cat-title">سباكة وصحي</strong>
+              <span class="cat-sub">تسريبات، تركيبات، صيانة</span>
+            </button>
+          </a>
+          <a href="category_details_kahraba.html">
+            <button type="button" class="cat-card" data-category="كهرباء وتأسيس" data-theme="purple">
+              <span class="cat-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></span>
+              <strong class="cat-title">كهرباء وتأسيس</strong>
+              <span class="cat-sub">إضاءة، لوحات توزيع، أعطال</span>
+            </button>
+          </a>
+          <button type="button" id="platformRatingCardBtn" class="cat-card" data-theme="gold">
+            <span class="cat-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></span>
+            <strong class="cat-title" id="ratingCardTitle">تقييم المنصة</strong>
+            <span class="cat-sub" id="ratingCardSub">4.9 ★ (أكثر من 5,000 تقييم)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- البوكس الموحد: إنشاء طلب صيانة جديد + قائمة طلباتي وعروض الفنيين -->
+      <div class="client-layout">
+
+        <!-- نموذج إنشاء طلب صيانة جديد -->
+        <div id="formCard" class="glass form-card">
+          <div class="form-title-row">
+            <span class="form-title-icon" aria-hidden="true"><i class="fa-regular fa-paper-plane"></i></span>
+            <div>
+              <h2 id="formHeading" class="section-title">إنشاء طلب صيانه جديد</h2>
+              <p class="section-desc">ادخل تفاصيل العطل وصور المنتج ليصل لجميع الفنيين المتخصصين القريبين منك.</p>
+            </div>
+          </div>
+
+          <form id="maintenanceForm" class="maintenance-form">
+            <div class="field">
+              <label for="category">نوع المنتج / فئة الصيانة *</label>
+              <select id="category" name="category" required>
+                <option value="">اختر نوع الصيانة...</option>
+                <option value="أجهزة كهربائية">أجهزة كهربائية</option>
+                <option value="أثاث منزل وتجارة">أثاث منزل وتجارة</option>
+                <option value="تكييفات وتبريد">تكييفات وتبريد</option>
+                <option value="سباكة وصحي">سباكة وصحي</option>
+                <option value="كهرباء وتأسيس">كهرباء وتأسيس</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="itemName">اسم الجهاز أو المنتج</label>
+              <input type="text" id="itemName" name="itemName" placeholder="مثال: غسالة أوتوماتيك، تكييف، ثلاجة..." required>
+            </div>
+
+            <div class="field">
+              <label for="location">العنوان / المنطقة *</label>
+              <input type="text" id="location" name="location" placeholder="مثال: القاهرة - المعادي - شارع 9" required>
+            </div>
+
+            <div class="field">
+              <label for="issueDetails">وصف العطل بالتفصيل *</label>
+              <textarea id="issueDetails" name="issueDetails" rows="4" placeholder="اشرح لفني إيه هي المشكلة بالضبط (مثلاً: الغسالة مش بتعصر بتطلع صوت عالي)..." required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="issueImage">ترافق صورة العطل / الجهاز (يوصى بها لتحديد العطل بدقة)</label>
+              <input type="file" id="issueImage" name="issueImage" accept="image/*" capture="environment">
+              <div id="imagePreviewBox" class="preview-box" hidden>
+                <img id="imagePreview" src="" alt="معاينة صورة العطل">
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn">إرسال الطلب للفنيين</button>
+          </form>
+        </div>
+
+        <!-- طلباتي الحالية والعروض -->
+        <div id="clientRequestsSection" class="requests-panel">
+          <div class="panel-header">
+            <h2 class="section-title">طلباتي وعروض الفنيين</h2>
+            <div class="panel-controls">
+              <select id="clientStatusFilter" aria-label="تصفية الطلبات حسب الحالة">
+                <option value="all">كل الحالات</option>
+                <option value="بانتظار العروض">بانتظار العروض</option>
+                <option value="بانتظار اختيار عرض">بانتظار اختيار عرض</option>
+                <option value="تمت الموافقة على عرض">تمت الموافقة على عرض</option>
+              </select>
+              <span id="clientReqCount" class="count-badge">0 طلب</span>
+            </div>
+          </div>
+
+          <div id="clientRequestsList" class="cards-stack"></div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= 2. واجهة الفني ================= -->
+    <section id="techSection" class="tech-layout" aria-label="لوحة الفني" hidden>
+
+      <!-- شريط حساب الفني -->
+      <div class="glass tech-account-bar">
+        <div id="techGuestBox" class="tech-account-row">
+          <div class="tech-account-info">
+            <div class="tech-avatar guest" aria-hidden="true">
+              <i class="fa-solid fa-user-gear"></i>
+            </div>
+            <div>
+              <h3 class="tech-account-title">لوحة فني الصيانة</h3>
+              <p class="tech-account-sub">اضغط على زر "تسجيل الدخول" واختر "أنا فني صيانة" وحدّد حرفتك لتخصيص الطلبات.</p>
+            </div>
+          </div>
+          <button type="button" id="techSectionLoginBtn" class="hero-btn-primary tech-login-btn">
+            <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
+            <span>تسجيل الدخول كفني</span>
+          </button>
+        </div>
+
+        <div id="techProfileBox" class="tech-account-row" hidden>
+          <div class="tech-account-info">
+            <div class="tech-avatar logged" aria-hidden="true">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <div>
+              <div class="tech-profile-top">
+                <h3 id="techProfileName" class="tech-account-title"></h3>
+                <span id="techProfileCraft" class="tag-category"></span>
+              </div>
+              <p id="techProfileMeta" class="tech-account-sub"></p>
+            </div>
+          </div>
+          <div class="tech-account-actions">
+            <button type="button" id="editTechProfileBtn" class="btn-secondary-sm">تعديل الحرفة والبيانات</button>
+            <button type="button" id="logoutTechBtn" class="btn-delete">تسجيل خروج</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass tech-banner">
+        <div>
+          <h2 class="section-title">الطلبات المتاحة للصيانة</h2>
+          <p class="section-desc">افحص صور الأعطال والتفاصيل وقدّم عرض السعر المناسب للعميل.</p>
+        </div>
+        <span id="techReqCount" class="count-badge">0 طلب متاح</span>
+      </div>
+
+      <!-- شريط الفلترة والبحث -->
+      <div class="glass filter-bar">
+        <div class="filter-group">
+          <label for="techCategoryFilter">التصنيف:</label>
+          <select id="techCategoryFilter">
+            <option value="all">كل التصنيفات</option>
+            <option value="أجهزة كهربائية">أجهزة كهربائية</option>
+            <option value="أثاث منزل وتجارة">أثاث منزل وتجارة</option>
+            <option value="تكييفات وتبريد">تكييفات وتبريد</option>
+            <option value="سباكة وصحي">سباكة وصحي</option>
+            <option value="كهرباء وتأسيس">كهرباء وتأسيس</option>
+          </select>
+        </div>
+
+        <div class="search-box">
+          <label for="techSearchInput" class="sr-only">بحث بالمنطقة أو العطل</label>
+          <input type="search" id="techSearchInput" placeholder="ابحث بالمنطقة أو نوع العطل (مثلاً: المعادي، غسالة)...">
+        </div>
+      </div>
+
+      <div id="techRequestsList" class="tech-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- ================= 3. نافذة تسجيل الدخول واختيار الدور (عميل / فني) ================= -->
+
+  <div id="loginModal" class="modal-overlay" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+      <div class="modal-header">
+        <h3 id="loginModalTitle" class="section-title">تسجيل الدخول</h3>
+        <button type="button" id="closeLoginModalBtn" class="modal-close" aria-label="إغلاق">&times;</button>
+      </div>
+
+      <p class="modal-summary">اكتب بياناتك أولاً، ثم اختر من الأسفل: <strong>أنا عميل</strong> أو <strong>أنا فني صيانة</strong>.</p>
+
+      <form id="unifiedLoginForm" class="maintenance-form">
+        <div class="field">
+          <label for="loginUserName">الاسم الكامل *</label>
+          <input type="text" id="loginUserName" placeholder="مثال: ندى صلاح أو م. شريف حسن" required>
+        </div>
+
+        <div class="field">
+          <label for="loginUserPhone">رقم الموبايل *</label>
+          <input type="tel" id="loginUserPhone" placeholder="مثال: 01012345678" required>
+        </div>
+
+        <div class="field">
+          <label for="loginUserArea">المنطقة / العنوان *</label>
+          <input type="text" id="loginUserArea" placeholder="مثال: القاهرة - المعادي" required>
+        </div>
+
+        <!-- حقل الحرفة يظهر عند اختيار "أنا فني صيانة" -->
+        <div id="craftFieldWrapper" class="field" hidden>
+          <label for="loginTechCraft">الحرفة / التخصص *</label>
+          <select id="loginTechCraft">
+            <option value="">اختر حرفتك...</option>
+            <option value="أجهزة كهربائية">أجهزة كهربائية (شاشات، غسالات، ثلاجات)</option>
+            <option value="أثاث منزل وتجارة">أثاث منزل وتجارة (تفكيك، تركيب، إصلاح)</option>
+            <option value="تكييفات وتبريد">تكييفات وتبريد (تنظيف، شحن فريون، صيانة)</option>
+            <option value="سباكة وصحي">سباكة وصحي (تسريبات، تركيبات، صيانة)</option>
+            <option value="كهرباء وتأسيس">كهرباء وتأسيس (إضاءة، لوحات توزيع، أعطال)</option>
+          </select>
+        </div>
+
+        <!-- اختيار الدور تحت البيانات -->
+        <div class="role-choice-box">
+          <span class="role-choice-label">اختر نوع الحساب:</span>
+          <div class="role-choice-grid">
+            <button type="button" id="chooseClientRoleBtn" class="role-choice-btn">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              <span>أنا عميل</span>
+            </button>
+            <button type="button" id="chooseTechRoleBtn" class="role-choice-btn">
+              <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+              <span>أنا فني صيانة</span>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" id="confirmLoginBtn" class="submit-btn">تأكيد الدخول</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= 4. نافذة تقديم عرض سعر (Modal) ================= -->
+  <div id="offerModal" class="modal-overlay" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle" class="section-title">تقديم عرض سعر</h3>
+        <button type="button" id="closeModalBtn" class="modal-close" aria-label="إغلاق">&times;</button>
+      </div>
+
+      <p id="modalTargetInfo" class="modal-summary"></p>
+
+      <form id="offerForm" class="maintenance-form">
+        <input type="hidden" id="targetRequestId">
+
+        <div class="field">
+          <label for="techNameInput">اسم الفني أو مركز الصيانة</label>
+          <input type="text" id="techNameInput" placeholder="مثال: فني أحمد - صيانة منزلية" required>
+        </div>
+
+        <div class="field">
+          <label for="offerPriceInput">التكلفة التقديرية (بالجنيه)</label>
+          <input type="number" id="offerPriceInput" min="1" placeholder="مثال: 250" required>
+        </div>
+
+        <div class="field">
+          <label for="offerNoteInput">ملاحظات وموعد المعاينة</label>
+          <textarea id="offerNoteInput" rows="3" placeholder="اكتب تفاصيل العرض أو الموعد المناسب للمعاينة..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">إرسال العرض للعميل</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= 5. نافذة كيف تعمل المنصة؟ ================= -->
+  <div id="howModal" class="modal-overlay" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="howModalTitle">
+      <div class="modal-header">
+        <h3 id="howModalTitle" class="section-title">كيف تعمل منصة صيانة تك؟</h3>
+        <button type="button" id="closeHowModalBtn" class="modal-close" aria-label="إغلاق">&times;</button>
+      </div>
+
+      <ol class="steps-list">
+        <li><strong>اختر الفئة وصوّر العطل:</strong> حدّد نوع الصيانة، اكتب العنوان وتفاصيل المشكلة، وأرفق صورة واضحة للعطل.</li>
+        <li><strong>استقبل عروض الفنيين:</strong> يطّلع الفنيون المتخصصون على طلبك ويرسلون عروض الأسعار والمواعيد.</li>
+        <li><strong>اقبل العرض الأنسب:</strong> قارن بين العروض واختر الفني المناسب لبدء الصيانة.</li>
+      </ol>
+
+      <button type="button" id="startFromHowBtn" class="submit-btn">ابدأ طلب صيانة الآن</button>
+    </div>
+  </div>
+
+  <!-- ================= 6. نافذة تقييم المنصة ================= -->
+  <div id="platformRatingModal" class="modal-overlay" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="ratingModalTitle">
+      <div class="modal-header">
+        <h3 id="ratingModalTitle" class="section-title">تقييم المنصة</h3>
+        <button type="button" id="closeRatingModalBtn" class="modal-close" aria-label="إغلاق">&times;</button>
+      </div>
+
+      <p id="ratingModalScore" class="modal-summary">4.9 / 5 ★ — بناءً على أكثر من 5,000 تقييم من العملاء.</p>
+
+      <ol class="steps-list" id="ratingHighlightsList">
+        <li><strong>سرعة الاستجابة:</strong> وصول عروض الفنيين في وقت قصير.</li>
+        <li><strong>شفافية الأسعار:</strong> مقارنة العروض والمواعيد قبل تأكيد الحجز.</li>
+        <li><strong>فنيون معتمدون:</strong> جودة تنفيذ ومتابعة مستمرة للطلبات.</li>
+      </ol>
+
+      <button type="button" id="closeRatingActionBtn" class="submit-btn">حسناً</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>منصة صيانة تك &copy; 2026 — ربط العملاء بفنيي الصيانة الموثوقين</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

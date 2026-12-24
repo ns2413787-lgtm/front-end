@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صيانة تك - تسجيل الدخول</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* الهيدر: اللوجو في ناحية وأزرار اللغة والمود في الناحية التانية في نفس الصف */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--card-bg, #111a2e);
+      border-bottom: 1px solid var(--border, #23314d);
+      padding: 12px 0;
+    }
+
+    body.light-theme .site-header {
+      background: #ffffff;
+      border-bottom-color: #cbd5e1;
+    }
+
+    .site-header .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 16px;
+      flex-wrap: nowrap !important;
+    }
+
+    .site-header .brand-logo {
+      display: inline-flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 10px;
+      text-decoration: none;
+      width: auto !important;
+    }
+
+    .site-header .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #25d0e8 0%, #2589e8 58%, #f2c94c 100%);
+      color: #ffffff;
+      font-size: 1.2rem;
+      box-shadow: 0 6px 16px rgba(37, 137, 232, 0.25);
+      flex-shrink: 0;
+    }
+
+    .site-header .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .site-header .brand-name {
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      color: #1697c8;
+    }
+
+    body.light-theme .site-header .brand-name {
+      color: #1697c8;
+    }
+
+    .site-header .brand-tag {
+      font-size: 0.72rem;
+      opacity: 0.75;
+    }
+
+    .site-header .header-actions {
+      display: inline-flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 10px;
+      flex-shrink: 0;
+      width: auto !important;
+    }
+
+    .site-header .theme-toggle-btn,
+    .site-header .lang-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* كارت تسجيل الدخول */
+    .login-page-main {
+      max-width: 720px;
+      margin: 32px auto 48px;
+      padding: 0 20px;
+      width: 100%;
+    }
+
+    .login-main-card {
+      padding: 32px;
+      border-radius: 20px;
+    }
+
+    .login-card-header {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border, #23314d);
+      text-align: center;
+    }
+
+    .login-card-header h1 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .login-form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* كل ليبل فوق البوكس بتاعه والبوكس بعرض كامل */
+    .login-form-stack .form-group {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: stretch !important;
+      gap: 8px;
+      width: 100%;
+      margin: 0 !important;
+    }
+
+    .login-form-stack .form-group label {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin: 0;
+      text-align: start;
+    }
+
+    .login-form-stack input[type="text"],
+    .login-form-stack input[type="email"],
+    .login-form-stack input[type="password"],
+    .login-form-stack select,
+    .login-form-stack textarea {
+      width: 100% !important;
+      display: block;
+      padding: 12px 14px !important;
+      border-radius: 12px !important;
+      border: 1px solid var(--border, #cbd5e1) !important;
+      background: var(--bg-soft, #0f172a) !important;
+      color: var(--text, #f8fafc) !important;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    body.light-theme .login-form-stack input[type="text"],
+    body.light-theme .login-form-stack input[type="email"],
+    body.light-theme .login-form-stack input[type="password"],
+    body.light-theme .login-form-stack select,
+    body.light-theme .login-form-stack textarea {
+      background: #f8fafc !important;
+      color: #0f172a !important;
+      border-color: #cbd5e1 !important;
+    }
+
+    .login-form-stack input:focus,
+    .login-form-stack select:focus,
+    .login-form-stack textarea:focus {
+      border-color: #2563eb !important;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16) !important;
+    }
+
+    .login-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .password-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+
+    .password-input-wrap input {
+      padding-inline-end: 46px !important;
+    }
+
+    .password-toggle-btn {
+      position: absolute;
+      inset-inline-end: 10px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted, #64748b);
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    .password-toggle-btn:hover {
+      color: #2563eb;
+      background: rgba(37, 99, 235, 0.08);
+    }
+
+    .login-role-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      width: 100%;
+    }
+
+    .login-role-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border, #cbd5e1);
+      background: var(--bg-soft, #0f172a);
+      color: var(--text, #f8fafc);
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    body.light-theme .login-role-btn {
+      background: #f8fafc;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+
+    .login-role-btn:hover {
+      border-color: #2563eb;
+    }
+
+    .login-role-btn.active {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+      border-color: transparent !important;
+      color: #ffffff !important;
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+    }
+
+    .login-sub-box {
+      padding: 18px;
+      border-radius: 14px;
+      background: var(--bg-soft, rgba(15, 23, 42, 0.5));
+      border: 1px solid var(--border, #23314d);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    body.light-theme .login-sub-box {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+    }
+
+    .login-field-error {
+      margin-top: 2px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #ef4444;
+    }
+
+    .login-alert {
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+
+    .login-alert.error {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.35);
+      color: #ef4444;
+    }
+
+    .login-alert.success {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.4);
+      color: #059669;
+    }
+
+    .login-extra-mt {
+      margin-top: 8px;
+    }
+
+    /* صف أزرار تسجيل الدخول وإنشاء حساب */
+    .login-actions-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .login-actions-row .submit-btn,
+    .login-actions-row .register-btn {
+      width: 100%;
+      margin: 0 !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .register-btn {
+      background: transparent;
+      border: 1.5px solid #2563eb;
+      color: #2563eb;
+    }
+
+    .register-btn:hover {
+      background: rgba(37, 99, 235, 0.1);
+    }
+
+    @media (max-width: 640px) {
+      .login-main-card {
+        padding: 20px;
+      }
+
+      .login-grid-2,
+      .login-role-grid,
+      .login-actions-row {
+        grid-template-columns: 1fr;
+      }
+
+      .site-header .theme-toggle-btn span,
+      .site-header .lang-toggle-btn span {
+        font-size: 0.78rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="صيانة تك">
+        <span class="brand-icon"><i class="fa-solid fa-wrench"></i></span>
+        <span class="brand-text-wrap">
+          <span class="brand-name" id="brandNameTitle">
+            <span class="brand-part-one" id="brandPartOne">صيانة</span><span class="brand-part-two" id="brandPartTwo">تك</span>
+          </span>
+          <span class="brand-tag" id="brandTag">FixIt Solutions</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn" aria-label="تبديل وضع الإضاءة">
+          <i id="themeToggleIcon" class="fa-solid fa-sun"></i>
+          <span id="themeToggleText">Light Mode</span>
+        </button>
+        <button type="button" id="langToggleBtn" class="lang-toggle-btn" aria-label="تبديل اللغة">
+          <i class="fa-solid fa-globe"></i>
+          <span id="langToggleText">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="login-page-main">
+    <section class="card login-main-card">
+      <div class="login-card-header">
+        <h1 id="pageTitle">تسجيل الدخول</h1>
+        <p class="section-desc" id="pageSubtitle">
+          أهلاً بك في صيانة تك — أدخل بياناتك واختر نوع الحساب للمتابعة
+        </p>
+      </div>
+
+      <form id="loginForm" class="login-form-stack" novalidate>
+        <div id="formAlert" class="login-alert" hidden></div>
+
+        <div class="form-group">
+          <label for="fullName"><span id="lblFullName">الاسم كامل</span> *</label>
+          <input
+            type="text"
+            id="fullName"
+            placeholder="مثال: ندى صلاح أو شريف حسن"
+            required
+          />
+          <p id="errFullName" class="login-field-error" hidden></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email"><span id="lblEmail">البريد الإلكتروني</span> *</label>
+          <input
+            type="email"
+            id="email"
+            dir="ltr"
+            placeholder="name@example.com"
+            required
+          />
+          <p id="errEmail" class="login-field-error" hidden></p>
+        </div>
+
+        <div class="form-group">
+          <label for="password"><span id="lblPassword">كلمة المرور</span> *</label>
+          <div class="password-input-wrap">
+            <input
+              type="password"
+              id="password"
+              placeholder="••••••••"
+              required
+            />
+            <button
+              type="button"
+              id="togglePasswordBtn"
+              class="password-toggle-btn"
+              aria-label="إظهار أو إخفاء كلمة المرور"
+            >
+              <i id="passwordEyeIcon" class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <p id="errPassword" class="login-field-error" hidden></p>
+        </div>
+
+        <div class="login-grid-2">
+          <div class="form-group">
+            <label for="governorateSelect"><span id="lblGovernorate">المحافظة</span> *</label>
+            <select id="governorateSelect" required></select>
+            <p id="errGovernorate" class="login-field-error" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label for="areaSelect"><span id="lblArea">المنطقة</span> *</label>
+            <select id="areaSelect" required></select>
+            <input
+              type="text"
+              id="customAreaInput"
+              class="login-extra-mt"
+              placeholder="اكتب اسم المنطقة أو الحي..."
+              hidden
+            />
+            <p id="errArea" class="login-field-error" hidden></p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="detailedAddress"><span id="lblAddress">العنوان التفصيلي</span> *</label>
+          <input
+            type="text"
+            id="detailedAddress"
+            placeholder="مثال: شارع 9 - عمارة 14 - الدور الرابع - شقة 8"
+            required
+          />
+          <p id="errAddress" class="login-field-error" hidden></p>
+        </div>
+
+        <div class="form-group">
+          <label id="lblRole">مين هو؟ (عميل ولا فني)</label>
+          <div class="login-role-grid">
+            <button type="button" id="roleClientBtn" class="login-role-btn active">
+              <i class="fa-solid fa-user"></i>
+              <span id="roleClientText">عميل</span>
+            </button>
+            <button type="button" id="roleTechBtn" class="login-role-btn">
+              <i class="fa-solid fa-user-gear"></i>
+              <span id="roleTechText">فني</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="technicianSection" class="login-sub-box" hidden>
+          <div class="form-group">
+            <label for="techSpecialtySelect"><span id="lblTechSpecialty">فني إيه؟ (التخصص)</span> *</label>
+            <select id="techSpecialtySelect"></select>
+            <p id="errTechSpecialty" class="login-field-error" hidden></p>
+          </div>
+
+          <div class="login-grid-2">
+            <div class="form-group">
+              <label for="craftCategorySelect">
+                <span id="lblCraftCategory">نوع الحرفة (مجالات الصيانة المتاحة)</span> *
+              </label>
+              <select id="craftCategorySelect"></select>
+              <p id="errCraftCategory" class="login-field-error" hidden></p>
+            </div>
+
+            <div class="form-group">
+              <label for="deviceTypeSelect">
+                <span id="lblDeviceType">نوع الأجهزة / الحاجة اللي عايز يصلحها</span> *
+              </label>
+              <select id="deviceTypeSelect"></select>
+              <input
+                type="text"
+                id="customDeviceInput"
+                class="login-extra-mt"
+                placeholder="اكتب نوع الجهاز أو الحاجة..."
+                hidden
+              />
+              <p id="errDeviceType" class="login-field-error" hidden></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- زراير تسجيل الدخول وإنشاء حساب جنب بعض -->
+        <div class="login-actions-row">
+          <button type="submit" id="submitBtn" class="btn-primary submit-btn" data-action="login">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span id="submitBtnText">تسجيل الدخول</span>
+          </button>
+
+          <button type="submit" id="registerBtn" class="register-btn" data-action="register">
+            <i class="fa-solid fa-user-plus"></i>
+            <span id="registerBtnText">إنشاء حساب</span>
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footerText">منصة صيانة تك © 2026 — ربط العملاء بفنيي الصيانة الموثوقين</p>
+    </div>
+  </footer>
+
+  <script>
+    const USER_SESSION_KEY = "siyana_user_session_v1";
+    const THEME_STORAGE_KEY = "siyana_theme_mode_v1";
+    const LANG_STORAGE_KEY = "siyana_lang_mode_v1";
+    const PREFERRED_ROLE_KEY = "siyana_preferred_login_role_v1";
+    const DASHBOARD_URL = "index.html";
+
+    const PLATFORM_SECTIONS = [
+      {
+        id: "electrical_appliances",
+        ar: "أجهزة كهربائية (شاشات، غسالات، ثلاجات)",
+        en: "Electrical Appliances (TVs, Washers, Fridges)",
+        indexCatAr: "أجهزة كهربائية",
+        craftAr: "فني أجهزة كهربائية",
+        craftEn: "Electrical Appliances Technician",
+        devices: [
+          { ar: "شاشات", en: "TVs / Screens" },
+          { ar: "غسالات", en: "Washing Machines" },
+          { ar: "ثلاجات", en: "Refrigerators" }
+        ]
+      },
+      {
+        id: "home_furniture_carpentry",
+        ar: "أثاث منزل ونجارة (تفكيك، تركيب، إصلاح)",
+        en: "Home Furniture & Carpentry (Disassembly, Assembly, Repair)",
+        indexCatAr: "أثاث منزل وتجارة",
+        craftAr: "فني أثاث منزل ونجارة",
+        craftEn: "Home Furniture & Carpentry Technician",
+        devices: [
+          { ar: "تفكيك", en: "Disassembly" },
+          { ar: "تركيب", en: "Assembly / Installation" },
+          { ar: "إصلاح", en: "Furniture Repair" }
+        ]
+      },
+      {
+        id: "ac_cooling",
+        ar: "تكييفات وتبريد (تنظيف، شحن فريون، صيانة)",
+        en: "Air Conditioning & Cooling (Cleaning, Freon Recharge, Maintenance)",
+        indexCatAr: "تكييفات وتبريد",
+        craftAr: "فني تكييفات وتبريد",
+        craftEn: "Air Conditioning & Cooling Technician",
+        devices: [
+          { ar: "تنظيف", en: "AC Cleaning" },
+          { ar: "شحن فريون", en: "Freon Recharge" },
+          { ar: "صيانة", en: "AC Maintenance & Repair" }
+        ]
+      },
+      {
+        id: "plumbing_sanitary",
+        ar: "سباكة وصحي (تمديدات، تركيبات، صيانة)",
+        en: "Plumbing & Sanitary (Piping, Fixtures, Maintenance)",
+        indexCatAr: "سباكة وصحي",
+        craftAr: "فني سباكة وصحي",
+        craftEn: "Plumbing & Sanitary Technician",
+        devices: [
+          { ar: "تمديدات", en: "Piping / Extensions" },
+          { ar: "تركيبات", en: "Sanitary Fixtures" },
+          { ar: "صيانة", en: "Maintenance & Repairs" }
+        ]
+      },
+      {
+        id: "electricity_wiring",
+        ar: "كهرباء وتأسيس (إضاءة، لوحات توزيع، أعطال)",
+        en: "Electricity & Wiring (Lighting, Breaker Panels, Faults)",
+        indexCatAr: "كهرباء وتأسيس",
+        craftAr: "فني كهرباء وتأسيس",
+        craftEn: "Electricity & Wiring Technician",
+        devices: [
+          { ar: "إضاءة", en: "Lighting" },
+          { ar: "لوحات توزيع", en: "Breaker Panels" },
+          { ar: "أعطال", en: "Electrical Faults & Wiring" }
+        ]
+      }
+    ];
+
+    const EGYPT_GOVERNORATES = {
+      "القاهرة": {
+        en: "Cairo",
+        areas: [
+          { ar: "المعادي", en: "Maadi" },
+          { ar: "مدينة نصر", en: "Nasr City" },
+          { ar: "مصر الجديدة", en: "Heliopolis" },
+          { ar: "التجمع الخامس", en: "5th Settlement" },
+          { ar: "الرحاب", en: "Al Rehab" },
+          { ar: "مدينتي", en: "Madinaty" },
+          { ar: "وسط البلد", en: "Downtown" },
+          { ar: "الزمالك", en: "Zamalek" },
+          { ar: "جاردن سيتي", en: "Garden City" },
+          { ar: "المقطم", en: "Mokattam" },
+          { ar: "شبرا", en: "Shubra" },
+          { ar: "روض الفرج", en: "Rod El Farag" },
+          { ar: "السيدة زينب", en: "Sayeda Zeinab" },
+          { ar: "حلوان", en: "Helwan" },
+          { ar: "المعصرة", en: "Maasara" },
+          { ar: "طره", en: "Tora" },
+          { ar: "عين شمس", en: "Ain Shams" },
+          { ar: "المطرية", en: "Matariya" },
+          { ar: "الزيتون", en: "El Zeitoun" },
+          { ar: "حدائق القبة", en: "Hadayek El Kobba" },
+          { ar: "الوايلي", en: "El Wayli" },
+          { ar: "باب الشعرية", en: "Bab El Shaaria" },
+          { ar: "السلام", en: "El Salam" },
+          { ar: "المرج", en: "El Marg" },
+          { ar: "بدر", en: "Badr City" },
+          { ar: "الشروق", en: "El Shorouk" }
+        ]
+      },
+      "الجيزة": {
+        en: "Giza",
+        areas: [
+          { ar: "الدقي", en: "Dokki" },
+          { ar: "المهندسين", en: "Mohandessin" },
+          { ar: "العجوزة", en: "Agouza" },
+          { ar: "الهرم", en: "Haram" },
+          { ar: "فيصل", en: "Faisal" },
+          { ar: "6 أكتوبر", en: "6th of October" },
+          { ar: "الشيخ زايد", en: "Sheikh Zayed" },
+          { ar: "حدائق أكتوبر", en: "October Gardens" },
+          { ar: "إمبابة", en: "Imbaba" },
+          { ar: "الوراق", en: "El Warraq" },
+          { ar: "بولاق الدكرور", en: "Bulaq El Dakrour" },
+          { ar: "العمرانية", en: "Omraniya" },
+          { ar: "أبو النمرس", en: "Abu El Nomros" },
+          { ar: "الحوامدية", en: "El Hawamdeya" },
+          { ar: "البدرشين", en: "El Badrashein" },
+          { ar: "العياط", en: "El Ayat" },
+          { ar: "الصف", en: "El Saff" },
+          { ar: "أطفيح", en: "Atfih" },
+          { ar: "كرداسة", en: "Kerdasa" },
+          { ar: "منشأة القناطر", en: "Manshat El Qanater" }
+        ]
+      },
+      "الإسكندرية": {
+        en: "Alexandria",
+        areas: [
+          { ar: "سموحة", en: "Smouha" },
+          { ar: "سيدي جابر", en: "Sidi Gaber" },
+          { ar: "ستانلي", en: "Stanley" },
+          { ar: "جليم", en: "Glym" },
+          { ar: "سان ستيفانو", en: "San Stefano" },
+          { ar: "لوران", en: "Louran" },
+          { ar: "كفر عبده", en: "Kafr Abdo" },
+          { ar: "رشدي", en: "Rushdy" },
+          { ar: "سبورتنج", en: "Sporting" },
+          { ar: "الإبراهيمية", en: "El Ibrahimiya" },
+          { ar: "كامب شيزار", en: "Camp Caesar" },
+          { ar: "الشاطبي", en: "El Shatby" },
+          { ar: "محطة الرمل", en: "Mahatet El Raml" },
+          { ar: "المنشية", en: "El Mansheya" },
+          { ar: "الجمرك", en: "El Gomrok" },
+          { ar: "المنتزه", en: "Montaza" },
+          { ar: "ميامي", en: "Miami" },
+          { ar: "سيدي بشر", en: "Sidi Bishr" },
+          { ar: "العصافرة", en: "Asafra" },
+          { ar: "المندرة", en: "Mandara" },
+          { ar: "أبو قير", en: "Abu Qir" },
+          { ar: "العجمي", en: "Agami" },
+          { ar: "الهانوفيل", en: "El Hanoville" },
+          { ar: "برج العرب", en: "Borg El Arab" },
+          { ar: "العامرية", en: "Amreya" }
+        ]
+      },
+      "الدقهلية": {
+        en: "Dakahlia",
+        areas: [
+          { ar: "المنصورة", en: "Mansoura" },
+          { ar: "حي الجامعة - المنصورة", en: "El Gamea Dist." },
+          { ar: "توريل - المنصورة", en: "Toriel" },
+          { ar: "طلخا", en: "Talkha" },
+          { ar: "ميت غمر", en: "Mit Ghamr" },
+          { ar: "بلقاس", en: "Belqas" },
+          { ar: "دكرنس", en: "Dekernes" },
+          { ar: "السنبلاوين", en: "El Sinbellawein" },
+          { ar: "منية النصر", en: "Menyet El Nasr" },
+          { ar: "أجا", en: "Aga" },
+          { ar: "شربين", en: "Sherbin" },
+          { ar: "المطرية", en: "Matariya" },
+          { ar: "بني عبيد", en: "Bani Ebeid" },
+          { ar: "تمي الأمديد", en: "Tami El Amdeed" },
+          { ar: "الجمالية", en: "El Gamaliya" },
+          { ar: "نبروه", en: "Nabaroh" }
+        ]
+      },
+      "البحر الأحمر": {
+        en: "Red Sea",
+        areas: [
+          { ar: "الغردقة", en: "Hurghada" },
+          { ar: "الدهار - الغردقة", en: "El Dahar" },
+          { ar: "سقارة - الغردقة", en: "Sakkala" },
+          { ar: "الجونة", en: "El Gouna" },
+          { ar: "سفاجا", en: "Safaga" },
+          { ar: "القصير", en: "Al Qusair" },
+          { ar: "مرسى علم", en: "Marsa Alam" },
+          { ar: "رأس غارب", en: "Ras Gharib" },
+          { ar: "شلاتين", en: "Shalateen" },
+          { ar: "حلايب", en: "Halayeb" }
+        ]
+      },
+      "البحيرة": {
+        en: "Beheira",
+        areas: [
+          { ar: "دمنهور", en: "Damanhour" },
+          { ar: "كفر الدوار", en: "Kafr El Dawwar" },
+          { ar: "إدكو", en: "Edku" },
+          { ar: "رشيد", en: "Rashid" },
+          { ar: "أبو حمص", en: "Abu Hummus" },
+          { ar: "الدلنجات", en: "El Delengat" },
+          { ar: "المحمودية", en: "Mahmoudiyah" },
+          { ar: "إيتاي البارود", en: "Itay El Barud" },
+          { ar: "كوم حمادة", en: "Kom Hamada" },
+          { ar: "بدر", en: "Badr" },
+          { ar: "وادي النطرون", en: "Wadi El Natrun" },
+          { ar: "شبراخيت", en: "Shubrakhit" },
+          { ar: "الرحمانية", en: "El Rahmaniya" },
+          { ar: "حوش عيسى", en: "Housh Eissa" },
+          { ar: "النوبارية الجديدة", en: "New Nubariya" }
+        ]
+      },
+      "الفيوم": {
+        en: "Faiyum",
+        areas: [
+          { ar: "مدينة الفيوم", en: "Faiyum City" },
+          { ar: "الفيوم الجديدة", en: "New Faiyum" },
+          { ar: "إطسا", en: "Itsa" },
+          { ar: "سنورس", en: "Sinnuris" },
+          { ar: "طامية", en: "Tamiya" },
+          { ar: "يوسف الصديق", en: "Youssef El Seddik" },
+          { ar: "أبشواي", en: "Ibshway" }
+        ]
+      },
+      "الغربية": {
+        en: "Gharbia",
+        areas: [
+          { ar: "طنطا", en: "Tanta" },
+          { ar: "المحلة الكبرى", en: "El Mahalla El Kubra" },
+          { ar: "كفر الزيات", en: "Kafr El Zayat" },
+          { ar: "زفتى", en: "Zifta" },
+          { ar: "السنطة", en: "El Santa" },
+          { ar: "قطور", en: "Qutour" },
+          { ar: "بسيون", en: "Basyoun" },
+          { ar: "سمنود", en: "Samannud" }
+        ]
+      },
+      "الإسماعيلية": {
+        en: "Ismailia",
+        areas: [
+          { ar: "حي أول الإسماعيلية", en: "Ismailia 1st Dist." },
+          { ar: "حي ثان الإسماعيلية", en: "Ismailia 2nd Dist." },
+          { ar: "حي ثالث الإسماعيلية", en: "Ismailia 3rd Dist." },
+          { ar: "فايد", en: "Fayed" },
+          { ar: "القنطرة شرق", en: "Qantara East" },
+          { ar: "القنطرة غرب", en: "Qantara West" },
+          { ar: "أبو صوير", en: "Abu Suwayr" },
+          { ar: "التل الكبير", en: "El Tal El Kebir" }
+        ]
+      },
+      "المنوفية": {
+        en: "Monufia",
+        areas: [
+          { ar: "شبين الكوم", en: "Shibin El Kom" },
+          { ar: "مدينة السادات", en: "Sadat City" },
+          { ar: "منوف", en: "Menouf" },
+          { ar: "أشمون", en: "Ashmoun" },
+          { ar: "الباجور", en: "El Bagour" },
+          { ar: "قويسنا", en: "Quesna" },
+          { ar: "تلا", en: "Tala" },
+          { ar: "بركة السبع", en: "Birkat El Sab" },
+          { ar: "الشهداء", en: "El Shohada" }
+        ]
+      },
+      "المنيا": {
+        en: "Minya",
+        areas: [
+          { ar: "المنيا", en: "Minya City" },
+          { ar: "المنيا الجديدة", en: "New Minya" },
+          { ar: "ملوي", en: "Mallawi" },
+          { ar: "سمالوط", en: "Samalut" },
+          { ar: "بني مزار", en: "Beni Mazar" },
+          { ar: "مطاي", en: "Matay" },
+          { ar: "مغاغة", en: "Maghagha" },
+          { ar: "أبو قرقاص", en: "Abu Qurqas" },
+          { ar: "دير مواس", en: "Deir Mawas" },
+          { ar: "العدوة", en: "El Idwa" }
+        ]
+      },
+      "القليوبية": {
+        en: "Qalyubia",
+        areas: [
+          { ar: "بنها", en: "Banha" },
+          { ar: "شبرا الخيمة - شرق", en: "Shubra El Kheima East" },
+          { ar: "شبرا الخيمة - غرب", en: "Shubra El Kheima West" },
+          { ar: "العبور", en: "Obour" },
+          { ar: "قليوب", en: "Qalyub" },
+          { ar: "الخانكة", en: "El Khanka" },
+          { ar: "الخصوص", en: "El Khosus" },
+          { ar: "كفر شكر", en: "Kafr Shukr" },
+          { ar: "طوخ", en: "Tukh" },
+          { ar: "قها", en: "Qaha" },
+          { ar: "شبين القناطر", en: "Shibin El Qanater" }
+        ]
+      },
+      "الوادي الجديد": {
+        en: "New Valley",
+        areas: [
+          { ar: "الخارجة", en: "Kharga" },
+          { ar: "الداخلة", en: "Dakhla" },
+          { ar: "الفرافرة", en: "Farafra" },
+          { ar: "بلاط", en: "Balat" },
+          { ar: "باريس", en: "Baris" }
+        ]
+      },
+      "السويس": {
+        en: "Suez",
+        areas: [
+          { ar: "حي السويس", en: "Suez Dist." },
+          { ar: "حي الأربعين", en: "Al Arbaeen" },
+          { ar: "حي الجناين", en: "Al Ganayen" },
+          { ar: "حي عتاقة", en: "Attaka" },
+          { ar: "حي فيصل", en: "Faisal Dist." },
+          { ar: "العين السخنة", en: "Ain Sokhna" }
+        ]
+      },
+      "أسوان": {
+        en: "Aswan",
+        areas: [
+          { ar: "أسوان", en: "Aswan City" },
+          { ar: "أسوان الجديدة", en: "New Aswan" },
+          { ar: "كوم أمبو", en: "Kom Ombo" },
+          { ar: "إدفو", en: "Edfu" },
+          { ar: "دراو", en: "Daraw" },
+          { ar: "نصر النوبة", en: "Nasr El Noba" },
+          { ar: "أبو سمبل", en: "Abu Simbel" }
+        ]
+      },
+      "أسيوط": {
+        en: "Asyut",
+        areas: [
+          { ar: "أسيوط - حي شرق", en: "Asyut East" },
+          { ar: "أسيوط - حي غرب", en: "Asyut West" },
+          { ar: "أسيوط الجديدة", en: "New Asyut" },
+          { ar: "ديروط", en: "Dairut" },
+          { ar: "منفلوط", en: "Manfalut" },
+          { ar: "القوصية", en: "El Qusiya" },
+          { ar: "أبنوب", en: "Abnub" },
+          { ar: "الفتح", en: "El Fath" },
+          { ar: "أبو تيج", en: "Abu Tig" },
+          { ar: "صدفا", en: "Sidfa" },
+          { ar: "الغنايم", en: "El Ghanayem" },
+          { ar: "ساحل سليم", en: "Sahel Selim" },
+          { ar: "البداري", en: "El Badari" }
+        ]
+      },
+      "بني سويف": {
+        en: "Beni Suef",
+        areas: [
+          { ar: "بني سويف", en: "Beni Suef City" },
+          { ar: "بني سويف الجديدة", en: "New Beni Suef" },
+          { ar: "الواسطى", en: "Al Wasta" },
+          { ar: "ناصر", en: "Nasser" },
+          { ar: "إهناسيا", en: "Ihnasya" },
+          { ar: "ببا", en: "Biba" },
+          { ar: "سمسطا", en: "Sumusta" },
+          { ar: "الفشن", en: "El Fashn" }
+        ]
+      },
+      "بورسعيد": {
+        en: "Port Said",
+        areas: [
+          { ar: "حي الشرق", en: "Al Sharq" },
+          { ar: "حي العرب", en: "Al Arab" },
+          { ar: "حي المناخ", en: "Al Manakh" },
+          { ar: "حي الضواحي", en: "Al Dhawahy" },
+          { ar: "حي الزهور", en: "Al Zohor" },
+          { ar: "حي الجنوب", en: "Al Ganoub" },
+          { ar: "بورفؤاد", en: "Port Fuad" },
+          { ar: "بورفؤاد الجديدة", en: "New Port Fuad" }
+        ]
+      },
+      "دمياط": {
+        en: "Damietta",
+        areas: [
+          { ar: "دمياط", en: "Damietta City" },
+          { ar: "دمياط الجديدة", en: "New Damietta" },
+          { ar: "فارسكور", en: "Faraskour" },
+          { ar: "رأس البر", en: "Ras El Bar" },
+          { ar: "الزرقا", en: "El Zarqa" },
+          { ar: "كفر البطيخ", en: "Kafr El Battikh" },
+          { ar: "كفر سعد", en: "Kafr Saad" },
+          { ar: "ميت أبو غالب", en: "Mit Abu Ghalib" },
+          { ar: "عزبة البرج", en: "Ezbet El Borg" }
+        ]
+      },
+      "جنوب سيناء": {
+        en: "South Sinai",
+        areas: [
+          { ar: "شرم الشيخ", en: "Sharm El Sheikh" },
+          { ar: "دهب", en: "Dahab" },
+          { ar: "نويبع", en: "Nuweiba" },
+          { ar: "طابا", en: "Taba" },
+          { ar: "الطور", en: "El Tor" },
+          { ar: "سانت كاترين", en: "Saint Catherine" },
+          { ar: "أبو رديس", en: "Abu Rudeis" },
+          { ar: "أبو زنيمة", en: "Abu Zenima" },
+          { ar: "رأس سدر", en: "Ras Sidr" }
+        ]
+      },
+      "كفر الشيخ": {
+        en: "Kafr El Sheikh",
+        areas: [
+          { ar: "كفر الشيخ", en: "Kafr El Sheikh City" },
+          { ar: "دسوق", en: "Desouk" },
+          { ar: "بلطيم", en: "Baltim" },
+          { ar: "فوة", en: "Fuwwah" },
+          { ar: "مطوبس", en: "Metoubes" },
+          { ar: "الحامول", en: "El Hamool" },
+          { ar: "بيلا", en: "Bila" },
+          { ar: "الرياض", en: "El Reyad" },
+          { ar: "سيدي سالم", en: "Sidi Salem" },
+          { ar: "قلين", en: "Qallin" }
+        ]
+      },
+      "مطروح": {
+        en: "Matrouh",
+        areas: [
+          { ar: "مرسى مطروح", en: "Marsa Matrouh" },
+          { ar: "العلمين", en: "El Alamein" },
+          { ar: "العلمين الجديدة", en: "New Alamein" },
+          { ar: "سيوة", en: "Siwa" },
+          { ar: "الحمام", en: "El Hamam" },
+          { ar: "الضبعة", en: "El Dabaa" },
+          { ar: "النجيلة", en: "El Negaila" },
+          { ar: "سيدي براني", en: "Sidi Barrani" },
+          { ar: "السلوم", en: "El Salloum" }
+        ]
+      },
+      "الأقصر": {
+        en: "Luxor",
+        areas: [
+          { ar: "الأقصر", en: "Luxor City" },
+          { ar: "طيبة الجديدة", en: "New Tiba" },
+          { ar: "إسنا", en: "Esna" },
+          { ar: "أرمنت", en: "Armant" },
+          { ar: "القرنة", en: "El Qurna" },
+          { ar: "الزينية", en: "El Zinia" },
+          { ar: "البياضية", en: "El Bayadiya" },
+          { ar: "الطود", en: "El Tod" }
+        ]
+      },
+      "قنا": {
+        en: "Qena",
+        areas: [
+          { ar: "قنا", en: "Qena City" },
+          { ar: "قنا الجديدة", en: "New Qena" },
+          { ar: "نجع حمادي", en: "Nag Hammadi" },
+          { ar: "قوص", en: "Qus" },
+          { ar: "دشنا", en: "Dishna" },
+          { ar: "فرشوط", en: "Farshut" },
+          { ar: "أبو تشت", en: "Abu Tesht" },
+          { ar: "نقادة", en: "Naqada" },
+          { ar: "الوقف", en: "El Waqf" }
+        ]
+      },
+      "شمال سيناء": {
+        en: "North Sinai",
+        areas: [
+          { ar: "العريش", en: "Arish" },
+          { ar: "الشيخ زويد", en: "Sheikh Zuweid" },
+          { ar: "رفح", en: "Rafah" },
+          { ar: "بئر العبد", en: "Bir El Abd" },
+          { ar: "الحسنة", en: "El Hasana" },
+          { ar: "نخل", en: "Nakhl" }
+        ]
+      },
+      "سوهاج": {
+        en: "Sohag",
+        areas: [
+          { ar: "سوهاج", en: "Sohag City" },
+          { ar: "سوهاج الجديدة", en: "New Sohag" },
+          { ar: "أخميم", en: "Akhmim" },
+          { ar: "أخميم الجديدة", en: "New Akhmim" },
+          { ar: "جرجا", en: "Girga" },
+          { ar: "طهطا", en: "Tahta" },
+          { ar: "طما", en: "Tama" },
+          { ar: "المراغة", en: "El Maragha" },
+          { ar: "المنشأة", en: "El Monshah" },
+          { ar: "دار السلام", en: "Dar El Salam" },
+          { ar: "جهينة", en: "Juhayna" },
+          { ar: "ساقلتة", en: "Saqultah" }
+        ]
+      }
+    };
+
+    const STRINGS = {
+      ar: {
+        pageTitle: "صيانة تك - تسجيل الدخول",
+        partOne: "صيانة",
+        partTwo: "تك",
+        brandTag: "FixIt Solutions",
+        langBtnText: "EN",
+        themeDark: "Dark Mode",
+        themeLight: "Light Mode",
+        pageHeading: "تسجيل الدخول",
+        pageSubtitle: "أهلاً بك في صيانة تك — أدخل بياناتك واختر نوع الحساب للمتابعة",
+        lblFullName: "الاسم كامل",
+        fullNamePh: "مثال: ندى صلاح أو شريف حسن",
+        lblEmail: "البريد الإلكتروني",
+        lblPassword: "كلمة المرور",
+        lblGovernorate: "المحافظة",
+        govDefault: "-- اختر المحافظة --",
+        lblArea: "المنطقة",
+        areaFirst: "-- اختر المحافظة أولاً --",
+        areaDefault: "-- اختر المنطقة --",
+        areaOther: "منطقة أخرى / كتابة يدوية",
+        customAreaPh: "اكتب اسم المنطقة أو الحي...",
+        lblAddress: "العنوان التفصيلي",
+        addressPh: "مثال: شارع 9 - عمارة 14 - الدور الرابع - شقة 8",
+        lblRole: "مين هو؟ (عميل ولا فني)",
+        roleClientText: "عميل",
+        roleTechText: "فني",
+        lblTechSpecialty: "فني إيه؟ (التخصص)",
+        techSpecialtyDefault: "-- اختر فني إيه --",
+        lblCraftCategory: "نوع الحرفة (مجالات الصيانة المتاحة)",
+        craftDefault: "-- اختر نوع الحرفة --",
+        lblDeviceType: "نوع الأجهزة / الحاجة اللي عايز يصلحها",
+        deviceDefault: "-- اختر نوع الجهاز أو الحاجة --",
+        deviceOther: "نوع آخر (اكتبه يدوياً)",
+        customDevicePh: "اكتب نوع الجهاز أو الحاجة...",
+        submitBtnText: "تسجيل الدخول",
+        registerBtnText: "إنشاء حساب",
+        footerText: "منصة صيانة تك © 2026 — ربط العملاء بفنيي الصيانة الموثوقين",
+        errRequired: "هذا الحقل مطلوب.",
+        errEmail: "أدخل بريد إلكتروني صحيح.",
+        errPassword: "كلمة المرور يجب ألا تقل عن 6 أحرف.",
+        alertInvalid: "يرجى استكمال جميع الحقول المطلوبة.",
+        alertSuccessLogin: "تم تسجيل الدخول بنجاح، جاري التوجيه للمنصة...",
+        alertSuccessRegister: "تم إنشاء الحساب بنجاح، جاري التوجيه للمنصة..."
+      },
+      en: {
+        pageTitle: "Siyana Tech - Log In",
+        partOne: "Siyana",
+        partTwo: "Tech",
+        brandTag: "FixIt Solutions",
+        langBtnText: "عربي",
+        themeDark: "Dark Mode",
+        themeLight: "Light Mode",
+        pageHeading: "Log In",
+        pageSubtitle: "Welcome to Siyana Tech — enter your details and select your account type",
+        lblFullName: "Full Name",
+        fullNamePh: "e.g. Nada Salah or Sherif Hassan",
+        lblEmail: "Email",
+        lblPassword: "Password",
+        lblGovernorate: "Governorate",
+        govDefault: "-- Select Governorate --",
+        lblArea: "Area / District",
+        areaFirst: "-- Select Governorate First --",
+        areaDefault: "-- Select Area --",
+        areaOther: "Other area / type manually",
+        customAreaPh: "Type area or neighborhood...",
+        lblAddress: "Detailed Address",
+        addressPh: "e.g. St 9 - Bldg 14 - 4th Floor - Apt 8",
+        lblRole: "Who are you? (Client or Technician)",
+        roleClientText: "Client",
+        roleTechText: "Technician",
+        lblTechSpecialty: "What kind of technician? (Specialty)",
+        techSpecialtyDefault: "-- Select Technician Type --",
+        lblCraftCategory: "Craft Type (By Available Maintenance Fields)",
+        craftDefault: "-- Select Craft Type --",
+        lblDeviceType: "Device / Item Type to Repair",
+        deviceDefault: "-- Select Device / Item Type --",
+        deviceOther: "Other type (type manually)",
+        customDevicePh: "Type device or item name...",
+        submitBtnText: "Log In",
+        registerBtnText: "Create Account",
+        footerText: "Siyana Tech Platform © 2026 — Connecting Clients with Trusted Technicians",
+        errRequired: "This field is required.",
+        errEmail: "Enter a valid email address.",
+        errPassword: "Password must be at least 6 characters.",
+        alertInvalid: "Please complete all required fields.",
+        alertSuccessLogin: "Logged in successfully, redirecting to platform...",
+        alertSuccessRegister: "Account created successfully, redirecting to platform..."
+      }
+    };
+
+    const appState = {
+      lang: "ar",
+      theme: "dark",
+      role: "client"
+    };
+
+    const htmlEl = document.documentElement;
+    const governorateSelect = document.getElementById("governorateSelect");
+    const areaSelect = document.getElementById("areaSelect");
+    const customAreaInput = document.getElementById("customAreaInput");
+    const techSpecialtySelect = document.getElementById("techSpecialtySelect");
+    const craftCategorySelect = document.getElementById("craftCategorySelect");
+    const deviceTypeSelect = document.getElementById("deviceTypeSelect");
+    const customDeviceInput = document.getElementById("customDeviceInput");
+    const passwordInput = document.getElementById("password");
+    const togglePasswordBtn = document.getElementById("togglePasswordBtn");
+    const passwordEyeIcon = document.getElementById("passwordEyeIcon");
+    const roleClientBtn = document.getElementById("roleClientBtn");
+    const roleTechBtn = document.getElementById("roleTechBtn");
+    const technicianSection = document.getElementById("technicianSection");
+    const loginForm = document.getElementById("loginForm");
+    const formAlert = document.getElementById("formAlert");
+    const themeToggleBtn = document.getElementById("themeToggleBtn");
+    const themeToggleIcon = document.getElementById("themeToggleIcon");
+    const themeToggleText = document.getElementById("themeToggleText");
+
+    function readStoredValue(key) {
+      try {
+        return localStorage.getItem(key);
+      } catch (err) {
+        return null;
+      }
+    }
+
+    function writeStoredValue(key, value) {
+      try {
+        localStorage.setItem(key, value);
+      } catch (err) {
+        console.warn("تعذر حفظ البيانات في localStorage:", err);
+      }
+    }
+
+    function applyTheme(mode) {
+      appState.theme = mode === "light" ? "light" : "dark";
+      const isLight = appState.theme === "light";
+      document.body.classList.toggle("light-theme", isLight);
+
+      if (themeToggleIcon && themeToggleText) {
+        if (isLight) {
+          themeToggleIcon.className = "fa-solid fa-moon";
+          themeToggleText.textContent = STRINGS[appState.lang].themeDark;
+        } else {
+          themeToggleIcon.className = "fa-solid fa-sun";
+          themeToggleText.textContent = STRINGS[appState.lang].themeLight;
+        }
+      }
+
+      writeStoredValue(THEME_STORAGE_KEY, appState.theme);
+    }
+
+    function syncCustomArea() {
+      const show = areaSelect.value === "__other__";
+      customAreaInput.hidden = !show;
+      if (show) customAreaInput.focus();
+    }
+
+    function syncCustomDevice() {
+      const show = deviceTypeSelect.value === "__other__";
+      customDeviceInput.hidden = !show;
+      if (show) customDeviceInput.focus();
+    }
+
+    function populateGovernorates(keepArea = true) {
+      const prevGov = governorateSelect.value;
+      const isAr = appState.lang === "ar";
+      const s = STRINGS[appState.lang];
+
+      governorateSelect.innerHTML = `<option value="">${s.govDefault}</option>`;
+      Object.keys(EGYPT_GOVERNORATES).forEach((gov) => {
+        const opt = document.createElement("option");
+        opt.value = gov;
+        opt.textContent = isAr ? gov : `${EGYPT_GOVERNORATES[gov].en} (${gov})`;
+        if (gov === prevGov) opt.selected = true;
+        governorateSelect.appendChild(opt);
+      });
+
+      populateAreas(governorateSelect.value, keepArea);
+    }
+
+    function populateAreas(gov, keepArea = true) {
+      const prevArea = keepArea ? areaSelect.value : "";
+      const isAr = appState.lang === "ar";
+      const s = STRINGS[appState.lang];
+
+      areaSelect.innerHTML = "";
+      if (!gov || !EGYPT_GOVERNORATES[gov]) {
+        areaSelect.disabled = true;
+        areaSelect.innerHTML = `<option value="">${s.areaFirst}</option>`;
+        customAreaInput.hidden = true;
+        return;
+      }
+
+      areaSelect.disabled = false;
+      areaSelect.innerHTML = `<option value="">${s.areaDefault}</option>`;
+      EGYPT_GOVERNORATES[gov].areas.forEach((a) => {
+        const opt = document.createElement("option");
+        opt.value = a.ar;
+        opt.textContent = isAr ? a.ar : `${a.en} (${a.ar})`;
+        if (a.ar === prevArea) opt.selected = true;
+        areaSelect.appendChild(opt);
+      });
+
+      const otherOpt = document.createElement("option");
+      otherOpt.value = "__other__";
+      otherOpt.textContent = s.areaOther;
+      if (prevArea === "__other__") otherOpt.selected = true;
+      areaSelect.appendChild(otherOpt);
+
+      syncCustomArea();
+    }
+
+    function populateSectionDropdowns() {
+      const prevTech = techSpecialtySelect.value;
+      const prevCraft = craftCategorySelect.value;
+      const prevDevice = deviceTypeSelect.value;
+      const isAr = appState.lang === "ar";
+      const s = STRINGS[appState.lang];
+
+      techSpecialtySelect.innerHTML =
+        `<option value="">${s.techSpecialtyDefault}</option>` +
+        PLATFORM_SECTIONS.map((sec) => {
+          const label = isAr ? sec.craftAr : sec.craftEn;
+          return `<option value="${sec.id}">${label}</option>`;
+        }).join("");
+      if (prevTech) techSpecialtySelect.value = prevTech;
+
+      craftCategorySelect.innerHTML =
+        `<option value="">${s.craftDefault}</option>` +
+        PLATFORM_SECTIONS.map((sec) => {
+          const secName = isAr ? sec.ar : sec.en;
+          return `<option value="${sec.id}">${secName}</option>`;
+        }).join("");
+      if (prevCraft) craftCategorySelect.value = prevCraft;
+
+      let deviceHtml = `<option value="">${s.deviceDefault}</option>`;
+      PLATFORM_SECTIONS.forEach((sec) => {
+        deviceHtml += `<optgroup label="${isAr ? sec.ar : sec.en}">`;
+        sec.devices.forEach((d, idx) => {
+          deviceHtml += `<option value="${sec.id}::${idx}">${isAr ? d.ar : d.en}</option>`;
+        });
+        deviceHtml += `</optgroup>`;
+      });
+      deviceHtml += `<option value="__other__">${s.deviceOther}</option>`;
+      deviceTypeSelect.innerHTML = deviceHtml;
+      if (prevDevice) deviceTypeSelect.value = prevDevice;
+      syncCustomDevice();
+    }
+
+    function applyLanguage(lang) {
+      appState.lang = lang === "en" ? "en" : "ar";
+      const s = STRINGS[appState.lang];
+      htmlEl.setAttribute("lang", appState.lang);
+      htmlEl.setAttribute("dir", appState.lang === "ar" ? "rtl" : "ltr");
+      document.title = s.pageTitle;
+
+      document.getElementById("brandPartOne").textContent = s.partOne;
+      document.getElementById("brandPartTwo").textContent = s.partTwo;
+      document.getElementById("brandTag").textContent = s.brandTag;
+      document.getElementById("langToggleText").textContent = s.langBtnText;
+      document.getElementById("pageTitle").textContent = s.pageHeading;
+      document.getElementById("pageSubtitle").textContent = s.pageSubtitle;
+      document.getElementById("lblFullName").textContent = s.lblFullName;
+      document.getElementById("fullName").placeholder = s.fullNamePh;
+      document.getElementById("lblEmail").textContent = s.lblEmail;
+      document.getElementById("lblPassword").textContent = s.lblPassword;
+      document.getElementById("lblGovernorate").textContent = s.lblGovernorate;
+      document.getElementById("lblArea").textContent = s.lblArea;
+      customAreaInput.placeholder = s.customAreaPh;
+      document.getElementById("lblAddress").textContent = s.lblAddress;
+      document.getElementById("detailedAddress").placeholder = s.addressPh;
+      document.getElementById("lblRole").textContent = s.lblRole;
+      document.getElementById("roleClientText").textContent = s.roleClientText;
+      document.getElementById("roleTechText").textContent = s.roleTechText;
+      document.getElementById("lblTechSpecialty").textContent = s.lblTechSpecialty;
+      document.getElementById("lblCraftCategory").textContent = s.lblCraftCategory;
+      document.getElementById("lblDeviceType").textContent = s.lblDeviceType;
+      customDeviceInput.placeholder = s.customDevicePh;
+      document.getElementById("submitBtnText").textContent = s.submitBtnText;
+      document.getElementById("registerBtnText").textContent = s.registerBtnText;
+      document.getElementById("footerText").textContent = s.footerText;
+
+      writeStoredValue(LANG_STORAGE_KEY, appState.lang);
+      populateGovernorates(true);
+      populateSectionDropdowns();
+      applyTheme(appState.theme);
+    }
+
+    function setRole(role) {
+      appState.role = role === "technician" ? "technician" : "client";
+      const isClient = appState.role === "client";
+      roleClientBtn.classList.toggle("active", isClient);
+      roleTechBtn.classList.toggle("active", !isClient);
+      technicianSection.hidden = isClient;
+    }
+
+    function showError(id, msg) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (msg) {
+        el.textContent = msg;
+        el.hidden = false;
+      } else {
+        el.textContent = "";
+        el.hidden = true;
+      }
+    }
+
+    function getSelectedArea() {
+      return areaSelect.value === "__other__" ? customAreaInput.value.trim() : areaSelect.value;
+    }
+
+    function getSelectedDeviceLabel() {
+      const val = deviceTypeSelect.value;
+      if (!val) return "";
+      if (val === "__other__") return customDeviceInput.value.trim();
+      const [secId, idxStr] = val.split("::");
+      const sec = PLATFORM_SECTIONS.find((item) => item.id === secId);
+      const item = sec?.devices?.[Number(idxStr)];
+      return item ? (appState.lang === "ar" ? item.ar : item.en) : val;
+    }
+
+    function validateForm() {
+      const s = STRINGS[appState.lang];
+      let ok = true;
+
+      const fullName = document.getElementById("fullName").value.trim();
+      showError("errFullName", fullName ? "" : s.errRequired);
+      if (!fullName) ok = false;
+
+      const email = document.getElementById("email").value.trim();
+      if (!email) {
+        showError("errEmail", s.errRequired);
+        ok = false;
+      } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showError("errEmail", s.errEmail);
+        ok = false;
+      } else {
+        showError("errEmail", "");
+      }
+
+      const pwd = passwordInput.value;
+      if (!pwd) {
+        showError("errPassword", s.errRequired);
+        ok = false;
+      } else if (pwd.length < 6) {
+        showError("errPassword", s.errPassword);
+        ok = false;
+      } else {
+        showError("errPassword", "");
+      }
+
+      const gov = governorateSelect.value;
+      showError("errGovernorate", gov ? "" : s.errRequired);
+      if (!gov) ok = false;
+
+      const area = getSelectedArea();
+      showError("errArea", area ? "" : s.errRequired);
+      if (!area) ok = false;
+
+      const address = document.getElementById("detailedAddress").value.trim();
+      showError("errAddress", address ? "" : s.errRequired);
+      if (!address) ok = false;
+
+      if (appState.role !== "client") {
+        const techSpec = techSpecialtySelect.value;
+        showError("errTechSpecialty", techSpec ? "" : s.errRequired);
+        if (!techSpec) ok = false;
+
+        const craftCat = craftCategorySelect.value;
+        showError("errCraftCategory", craftCat ? "" : s.errRequired);
+        if (!craftCat) ok = false;
+
+        const deviceVal = getSelectedDeviceLabel();
+        showError("errDeviceType", deviceVal ? "" : s.errRequired);
+        if (!deviceVal) ok = false;
+      }
+
+      return ok;
+    }
+
+    document.getElementById("langToggleBtn").addEventListener("click", () => {
+      applyLanguage(appState.lang === "ar" ? "en" : "ar");
+    });
+
+    themeToggleBtn.addEventListener("click", () => {
+      applyTheme(appState.theme === "dark" ? "light" : "dark");
+    });
+
+    window.addEventListener("storage", (event) => {
+      if (event.key === LANG_STORAGE_KEY && event.newValue && event.newValue !== appState.lang) {
+        applyLanguage(event.newValue);
+      } else if (event.key === THEME_STORAGE_KEY && event.newValue && event.newValue !== appState.theme) {
+        applyTheme(event.newValue);
+      }
+    });
+
+    window.addEventListener("pageshow", () => {
+      const latestLang = readStoredValue(LANG_STORAGE_KEY) === "en" ? "en" : "ar";
+      const latestTheme = readStoredValue(THEME_STORAGE_KEY) === "light" ? "light" : "dark";
+      if (latestLang !== appState.lang) {
+        applyLanguage(latestLang);
+      }
+      if (latestTheme !== appState.theme) {
+        applyTheme(latestTheme);
+      }
+    });
+
+    togglePasswordBtn.addEventListener("click", () => {
+      const isHidden = passwordInput.type === "password";
+      passwordInput.type = isHidden ? "text" : "password";
+      passwordEyeIcon.className = isHidden ? "fa-solid fa-eye-slash" : "fa-solid fa-eye";
+    });
+
+    governorateSelect.addEventListener("change", (e) => {
+      customAreaInput.value = "";
+      populateAreas(e.target.value, false);
+    });
+
+    areaSelect.addEventListener("change", syncCustomArea);
+    deviceTypeSelect.addEventListener("change", syncCustomDevice);
+
+    roleClientBtn.addEventListener("click", () => setRole("client"));
+    roleTechBtn.addEventListener("click", () => setRole("technician"));
+
+    loginForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const s = STRINGS[appState.lang];
+      const actionType = e.submitter?.dataset?.action === "register" ? "register" : "login";
+
+      if (!validateForm()) {
+        formAlert.className = "login-alert error";
+        formAlert.textContent = s.alertInvalid;
+        formAlert.hidden = false;
+        return;
+      }
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const gov = governorateSelect.value;
+      const area = getSelectedArea();
+      const address = document.getElementById("detailedAddress").value.trim();
+      const roleForIndex = appState.role === "technician" ? "tech" : "client";
+
+      let craftAr = "";
+      if (roleForIndex === "tech") {
+        const sec = PLATFORM_SECTIONS.find((item) => item.id === craftCategorySelect.value);
+        craftAr = sec ? sec.indexCatAr : "";
+      }
+
+      const sessionPayload = {
+        name: fullName,
+        email,
+        phone: "",
+        area: `${gov} - ${area} (${address})`,
+        role: roleForIndex,
+        craft: craftAr,
+        authAction: actionType,
+        faultSummary: "",
+        faultDetails: "",
+        deviceType: roleForIndex === "tech" ? getSelectedDeviceLabel() : ""
+      };
+
+      writeStoredValue(USER_SESSION_KEY, JSON.stringify(sessionPayload));
+      writeStoredValue(LANG_STORAGE_KEY, appState.lang);
+      writeStoredValue(THEME_STORAGE_KEY, appState.theme);
+      try {
+        localStorage.removeItem(PREFERRED_ROLE_KEY);
+      } catch (err) {}
+
+      formAlert.className = "login-alert success";
+      formAlert.textContent = actionType === "register" ? s.alertSuccessRegister : s.alertSuccessLogin;
+      formAlert.hidden = false;
+
+      setTimeout(() => {
+        window.location.href = DASHBOARD_URL;
+      }, 700);
+    });
+
+    const initialLang = readStoredValue(LANG_STORAGE_KEY) === "en" ? "en" : "ar";
+    const initialTheme = readStoredValue(THEME_STORAGE_KEY) === "light" ? "light" : "dark";
+    const preferredRole = readStoredValue(PREFERRED_ROLE_KEY);
+
+    appState.theme = initialTheme;
+    applyLanguage(initialLang);
+    setRole(preferredRole === "tech" ? "technician" : "client");
+  </script>
+</body>
+</html>
