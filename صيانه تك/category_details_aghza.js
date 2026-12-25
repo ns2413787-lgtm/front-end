@@ -129,15 +129,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تنظيف الحلة والفلتر",
-                    beforeImg: "whatsApp image 2026-12-20 at 10.02.16 AM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 10.02.16 AM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM1.jpeg",
                     beforeDesc: "ترسبات صابون وشوائب داخل الحلة.",
                     afterDesc: "تنظيف وتعقيم كامل وعمل ممتاز."
                 },
                 {
                     title: "نموذج 2: صيانة دورة الصرف والموتور",
-                    beforeImg: "whatsApp image 2026-12-20 at 10.02.16 AM2.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 10.02.16 AM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM2.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM3.jpeg",
                     beforeDesc: "توقف الطرف وصوت اهتزاز مرتفع.",
                     afterDesc: "تشغيل مستقر وسلس بدون اهتزاز."
                 }
@@ -155,15 +155,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Drum & Filter Cleaning",
-                    beforeImg: "whatsApp image 2026-12-20 at 10.02.16 AM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 10.02.16 AM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM1.jpeg",
                     beforeDesc: "Detergent buildup and residue inside drum.",
                     afterDesc: "Cleaned, sanitized, and running smoothly."
                 },
                 {
                     title: "Sample 2: Drain & Motor Service",
-                    beforeImg: "whatsApp image 2026-12-20 at 10.02.16 AM2.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 10.02.16 AM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM2.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 10.02.16 AM3.jpeg",
                     beforeDesc: "Drainage failure and loud vibration.",
                     afterDesc: "Stable, quiet operation."
                 }
@@ -189,8 +189,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: معالجة تسريب الصرف",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.18.05 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.18.05 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.18.05 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.18.05 PM1.jpeg",
                     beforeDesc: "تسريب مياه أسفل الغسالة أثناء التشغيل.",
                     afterDesc: "إصلاح كامل ومنع أي تسريب."
                 }
@@ -208,8 +208,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Drain Leak Repair",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.18.05 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.18.05 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.18.05 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.18.05 PM1.jpeg",
                     beforeDesc: "Water leaking underneath during cycle.",
                     afterDesc: "Repaired completely with zero leaks."
                 }
@@ -235,8 +235,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: صيانة دائرة التبريد والملفات",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.30.52 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.30.52 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.30.52 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.30.52 PM1.jpeg",
                     beforeDesc: "تراكم ثلج وضعف تبريد الكابينة.",
                     afterDesc: "تذويب وتنظيف وضبط درجة التبريد."
                 }
@@ -254,8 +254,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Cooling Circuit & Coil Service",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.30.52 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.30.52 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.30.52 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.30.52 PM1.jpeg",
                     beforeDesc: "Frost buildup and weak fridge cooling.",
                     afterDesc: "Defrosted, cleaned, and calibrated."
                 }
@@ -280,8 +280,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: ضبط كاوتش الباب والتبريد",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.34.59 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.34.58 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.34.59 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.34.58 PM.jpeg",
                     beforeDesc: "تسرب برودة بسبب عدم إحكام الباب.",
                     afterDesc: "غلق محكم وتبريد مستقر."
                 }
@@ -298,8 +298,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Door Gasket & Cooling Fix",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.34.59 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.34.58 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.34.59 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.34.58 PM.jpeg",
                     beforeDesc: "Cold air loss due to loose door seal.",
                     afterDesc: "Tight seal and steady cooling."
                 }
@@ -324,8 +324,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: صيانة إضاءة الشاشة (Backlight)",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.39.28 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.39.28 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.39.28 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.39.28 PM1.jpeg",
                     beforeDesc: "صوت بدون صورة وضعف إضاءة الخلفية.",
                     afterDesc: "إضاءة متساوية وصورة واضحة."
                 }
@@ -342,8 +342,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: TV Backlight Repair",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.39.28 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.39.28 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.39.28 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.39.28 PM1.jpeg",
                     beforeDesc: "Sound with no picture / dim backlight.",
                     afterDesc: "Even backlight and clear picture."
                 }
@@ -368,8 +368,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: إصلاح دائرة الباور والتشغيل",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.43.38 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.43.38 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.43.38 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.43.38 PM1.jpeg",
                     beforeDesc: "الشاشة لا تستجيب للريموت أو زر التشغيل.",
                     afterDesc: "تشغيل فوري وثابت."
                 }
@@ -386,8 +386,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Power Supply Repair",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.43.38 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.43.38 PM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.43.38 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.43.38 PM1.jpeg",
                     beforeDesc: "TV not responding to power button or remote.",
                     afterDesc: "Instant, stable power-on."
                 }

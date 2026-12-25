@@ -129,8 +129,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: ترتيب وتأمين لوحة القواطع",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.32.31 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.32.31 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.32.31 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.32.31 PM2.jpeg",
                     beforeDesc: "أسلاك متشابكة وقواطع غير منظمة.",
                     afterDesc: "توزيع منظم وتسمية واضحة وآمنة."
                 }
@@ -148,8 +148,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Breaker Panel Organization & Safety",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.32.31 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.32.31 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.32.31 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.32.31 PM2.jpeg",
                     beforeDesc: "Tangled wires and unorganized breakers.",
                     afterDesc: "Cleanly wired, labeled, and safe panel."
                 }
@@ -174,8 +174,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: معالجة نقاط التماس والفيش",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.33.51 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.33.51 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.33.51 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.33.51 PM2.jpeg",
                     beforeDesc: "سخونة وضعف توصيل في نقاط التشغيل.",
                     afterDesc: "توصيل محكم وآمن بدون سخونة."
                 }
@@ -192,8 +192,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Contact & Socket Repair",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.33.51 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.33.51 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.33.51 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.33.51 PM2.jpeg",
                     beforeDesc: "Overheating and loose connections.",
                     afterDesc: "Secure, cool, and reliable connections."
                 }
@@ -218,8 +218,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تأسيس وتمديد مسارات الكابلات",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.35.06 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.35.06 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.35.06 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.35.06 PM2.jpeg",
                     beforeDesc: "تكسير ومسارات غير مكتملة.",
                     afterDesc: "خراطيم وعلب موزعة بدقة وجاهزة للتشطيب."
                 }
@@ -236,8 +236,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Rough-In & Cable Routing",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.35.06 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.35.06 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.35.06 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.35.06 PM2.jpeg",
                     beforeDesc: "Chasing and incomplete cable paths.",
                     afterDesc: "Aligned conduits and boxes ready for finishing."
                 }
@@ -262,8 +262,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تمديد خطوط التغذية الرئيسية",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.36.20 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.36.20 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.36.20 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.36.20 PM2.jpeg",
                     beforeDesc: "نقص نقاط التغذية للأجهزة.",
                     afterDesc: "خطوط مستقلة ومؤمنة بالكامل."
                 }
@@ -280,8 +280,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Dedicated Power Lines",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.36.20 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.36.20 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.36.20 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.36.20 PM2.jpeg",
                     beforeDesc: "Missing power outlets for appliances.",
                     afterDesc: "Dedicated, safe lines installed."
                 }
@@ -306,8 +306,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تشطيب المفاتيح والإنارة الديكورية",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.37.48 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.37.48 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.37.48 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.37.48 PM2.jpeg",
                     beforeDesc: "أسلاك ظاهرة وبدون وحدات إنارة.",
                     afterDesc: "تشطيب نهائي متكامل وإنارة متناسقة."
                 }
@@ -324,8 +324,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Switches & Decorative Lighting",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.37.48 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.37.48 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.37.48 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.37.48 PM2.jpeg",
                     beforeDesc: "Exposed wires with no fixtures installed.",
                     afterDesc: "Complete finishing with balanced lighting."
                 }
@@ -350,8 +350,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تركيب وحدات الإضاءة والتشطيب",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.39.17 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.39.17 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.39.17 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.39.17 PM2.jpeg",
                     beforeDesc: "مخارج إنارة قبل التركيب.",
                     afterDesc: "إضاءة جاهزة وتقفيل نظيف."
                 }
@@ -368,8 +368,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Lighting Fixtures & Finishing",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.39.17 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.39.17 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.39.17 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.39.17 PM2.jpeg",
                     beforeDesc: "Lighting outlets prior to fixture install.",
                     afterDesc: "Working lighting and clean trim."
                 }

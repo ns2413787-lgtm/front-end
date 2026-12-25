@@ -132,15 +132,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: غسيل الوحدة الداخلية",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.30.17 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.30.18 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.30.17 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.30.18 pM1.jpeg",
                     beforeDesc: "تراكم الأتربة على ملف التبريد.",
                     afterDesc: "تنظيف عميق وتدفق هواء قوي."
                 },
                 {
                     title: "نموذج 2: صيانة الوحدة الخارجية",
-                    beforeImg: "whatsApp image 2026-12-22 at 1.32.24 pM2.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 1.32.24 pM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM2.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM3.jpeg",
                     beforeDesc: "انسداد الزعانف وضعف التبريد.",
                     afterDesc: "غسيل وضبط ضغط الفريون."
                 }
@@ -160,15 +160,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Indoor Unit Deep Wash",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.30.17 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.30.18 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.30.17 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.30.18 pM1.jpeg",
                     beforeDesc: "Heavy dust buildup on cooling coil.",
                     afterDesc: "Deep cleaned with strong airflow."
                 },
                 {
                     title: "Sample 2: Outdoor Unit Service",
-                    beforeImg: "whatsApp image 2026-12-22 at 1.32.24 pM2.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 1.32.24 pM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM2.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM3.jpeg",
                     beforeDesc: "Clogged fins causing weak cooling.",
                     afterDesc: "Washed and Freon pressure calibrated."
                 }
@@ -196,15 +196,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: معالجة تسريب المياه",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.05.02 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.05.03 pM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.05.02 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.05.03 pM3.jpeg",
                     beforeDesc: "انسداد حوض الصرف وتنقيط المياه.",
                     afterDesc: "تسليك كامل وضبط ميزان الوحدة."
                 },
                 {
                     title: "نموذج 2: تنظيف الفلاتر والمروحة",
-                    beforeImg: "whatsApp image 2026-12-22 at 1.32.24 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 1.32.24 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM1.jpeg",
                     beforeDesc: "تراكم رواسب تعيق حركة الهواء.",
                     afterDesc: "تشغيل سلس بدون أي تسريب."
                 }
@@ -224,15 +224,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Water Leakage Fix",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.05.02 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.05.03 pM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.05.02 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.05.03 pM3.jpeg",
                     beforeDesc: "Blocked drain tray and water dripping.",
                     afterDesc: "Cleared drain line and leveled unit."
                 },
                 {
                     title: "Sample 2: Filter & Blower Cleaning",
-                    beforeImg: "whatsApp image 2026-12-22 at 1.32.24 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 1.32.24 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 1.32.24 pM1.jpeg",
                     beforeDesc: "Debris restricting air circulation.",
                     afterDesc: "Smooth operation with zero leaks."
                 }
@@ -260,15 +260,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: غسيل السربنتينة بالضغط",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.05.03 pM2.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.05.03 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.05.03 pM2.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.05.03 pM1.jpeg",
                     beforeDesc: "طبقة أتربة كثيفة على الملفات.",
                     afterDesc: "تبريد سريع وملفات نظيفة تماماً."
                 },
                 {
                     title: "نموذج 2: تقليل الصوت والاهتزاز",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.05.04 pM6.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.11.14 pM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.05.04 pM6.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.11.14 pM.jpeg",
                     beforeDesc: "اهتزاز وصوت مرتفع أثناء التشغيل.",
                     afterDesc: "تثبيت وتشحيم وتشغيل هادئ."
                 }
@@ -288,15 +288,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: High-Pressure Coil Wash",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.05.03 pM2.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.05.03 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.05.03 pM2.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.05.03 pM1.jpeg",
                     beforeDesc: "Thick dust layer covering coils.",
                     afterDesc: "Fast cooling and spotless coils."
                 },
                 {
                     title: "Sample 2: Noise & Vibration Reduction",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.05.04 pM6.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.11.14 pM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.05.04 pM6.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.11.14 pM.jpeg",
                     beforeDesc: "Loud rattling and vibration.",
                     afterDesc: "Secured, lubricated, and quiet."
                 }
@@ -324,15 +324,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: صيانة الواجهة والهوايات",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.23.04 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.23.03 pM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.23.04 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.23.03 pM3.jpeg",
                     beforeDesc: "اتساخ الشبك الأمامي وضعف الهواء.",
                     afterDesc: "تنظيف كامل وتوزيع هواء أفضل."
                 },
                 {
                     title: "نموذج 2: تجديد الوحدة الداخلية",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.23.04 pM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.23.03 pM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.23.04 pM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.23.03 pM2.jpeg",
                     beforeDesc: "روائح غير مرغوبة وتراكم غبار.",
                     afterDesc: "تعقيم وتجديد أداء التبريد."
                 }
@@ -352,15 +352,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Grille & Louver Servicing",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.23.04 pM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.23.03 pM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.23.04 pM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.23.03 pM3.jpeg",
                     beforeDesc: "Dirty front grille and weak airflow.",
                     afterDesc: "Full clean and improved air throw."
                 },
                 {
                     title: "Sample 2: Interior Unit Refresh",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.23.04 pM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.23.03 pM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.23.04 pM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.23.03 pM2.jpeg",
                     beforeDesc: "Odors and dust accumulation.",
                     afterDesc: "Sanitized with restored cooling."
                 }
@@ -388,15 +388,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: صيانة مجاري الهواء (Ducts)",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.34.27 PM.jpeg",
-                    afterImg:" WhatsApp image 2026-12-22 at 2.34.27 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.34.27 PM.jpeg",
+                    afterImg:" WhatsApp Image 2026-12-22 at 2.34.27 pM1.jpeg",
                     beforeDesc: "تراكم أتربة داخل مجاري الهواء.",
                     afterDesc: "تنظيف وتعقيم وضبط تدفق الهواء."
                 },
                 {
                     title: "نموذج 2: فحص وصيانة الوحدة المركزية",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.34.32 PM3.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.34.32 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.34.32 PM3.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.34.32 PM2.jpeg",
                     beforeDesc: "انخفاض كفاءة التبريد في الأدوار.",
                     afterDesc: "استقرار درجات الحرارة في كل الغرف."
                 }
@@ -416,15 +416,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Air Duct Maintenance",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.34.27 PM.jpeg",
-                    afterImg: "WhatsApp image 2026-12-22 at 2.34.27 pM1.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.34.27 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.34.27 pM1.jpeg",
                     beforeDesc: "Dust inside air ducts.",
                     afterDesc: "Cleaned, sanitized, and balanced."
                 },
                 {
                     title: "Sample 2: Central Unit Servicing",
-                    beforeImg: "whatsApp image 2026-12-22 at 2.34.32 PM3.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 2.34.32 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 2.34.32 PM3.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 2.34.32 PM2.jpeg",
                     beforeDesc: "Uneven cooling across floors.",
                     afterDesc: "Consistent temperature in all rooms."
                 }
@@ -452,15 +452,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تنظيف وحدات الكونسيلد",
-                    beforeImg: "whatsApp image 2026-12-22 at 10.53.00 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 10.53.00 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 10.53.00 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 10.53.00 PM2.jpeg",
                     beforeDesc: "انسداد فتحات الخدمة والأتربة.",
                     afterDesc: "صيانة شاملة وعمل مثالي."
                 },
                 {
                     title: "نموذج 2: معايرة وتوازن التبريد",
-                    beforeImg: "WhatsApp image 2026-12-22 at 10.53.53 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 10.53.53 PM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 10.53.53 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 10.53.53 PM3.jpeg",
                     beforeDesc: "فرق تبريد ملحوظ بين الغرف.",
                     afterDesc: "توزيع هواء متوازن وكفاءة عالية."
                 }
@@ -480,15 +480,15 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Concealed Unit Cleaning",
-                    beforeImg: "whatsApp image 2026-12-22 at 10.53.00 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 10.53.00 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 10.53.00 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 10.53.00 PM2.jpeg",
                     beforeDesc: "Dust and obstructed service vents.",
                     afterDesc: "Full service and smooth operation."
                 },
                 {
                     title: "Sample 2: Cooling Calibration",
-                    beforeImg: "WhatsApp image 2026-12-22 at 10.53.53 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 10.53.53 PM3.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 10.53.53 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 10.53.53 PM3.jpeg",
                     beforeDesc: "Uneven room temperatures.",
                     afterDesc: "Balanced airflow and high efficiency."
                 }

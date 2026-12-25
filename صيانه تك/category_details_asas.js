@@ -129,8 +129,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تقوية وإصلاح هيكل الأثاث",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.49.53 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.49.53 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM.jpeg",
                     beforeDesc: "لقلقة وتفكك في الوصلات الخشبية.",
                     afterDesc: "تثبيت وتقوية كاملة وثبات ممتاز."
                 }
@@ -148,8 +148,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Frame Reinforcement & Repair",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.49.53 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.49.53 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM.jpeg",
                     beforeDesc: "Loose and wobbly wood joints.",
                     afterDesc: "Reinforced, aligned, and sturdy."
                 }
@@ -174,8 +174,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تغيير مجاري الأدراج وضبط الميزان",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.49.53 PM3.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.49.53 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM3.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM2.jpeg",
                     beforeDesc: "أدراج معلقة ومجاري تالفة.",
                     afterDesc: "مجاري جديدة وحركة سلسة."
                 }
@@ -192,8 +192,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Drawer Slides & Leveling",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.49.53 PM3.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.49.53 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM3.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.49.53 PM2.jpeg",
                     beforeDesc: "Sticking drawers and worn slides.",
                     afterDesc: "New slides and smooth movement."
                 }
@@ -218,8 +218,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: ضبط مفصلات ودرف المطبخ",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.57.35 PM3.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.57.35 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.57.35 PM3.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.57.35 PM2.jpeg",
                     beforeDesc: "درف مائلة ومفصلات ساقطة.",
                     afterDesc: "ضبط كامل وإغلاق ناعم."
                 }
@@ -236,8 +236,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Kitchen Hinges & Door Alignment",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.57.35 PM3.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.57.35 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.57.35 PM3.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.57.35 PM2.jpeg",
                     beforeDesc: "Sagging and misaligned cabinet doors.",
                     afterDesc: "Aligned and smooth soft closing."
                 }
@@ -262,8 +262,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: صيانة وحدة الحوض والأدراج",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.57.34 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.57.34 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.57.34 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.57.34 PM.jpeg",
                     beforeDesc: "تأثر الخشب بالرطوبة وصعوبة السحب.",
                     afterDesc: "عزل ومعالجة وتشغيل سلس."
                 }
@@ -280,8 +280,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Sink Cabinet & Drawer Service",
-                    beforeImg: "whatsApp image 2026-12-20 at 12.57.34 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 12.57.34 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 12.57.34 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 12.57.34 PM.jpeg",
                     beforeDesc: "Moisture wear and stiff drawer slide.",
                     afterDesc: "Sealed, treated, and smooth sliding."
                 }
@@ -306,8 +306,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تجديد دهان وخدوش الأبواب",
-                    beforeImg: "whatsApp image 2026-12-20 at 1.04.15 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 1.04.15 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM.jpeg",
                     beforeDesc: "خدوش وتقشير دهان واحتكاك بالأرض.",
                     afterDesc: "دهان متجدد وغلق محكم بدون احتكاك."
                 }
@@ -324,8 +324,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Door Refinishing & Clearance",
-                    beforeImg: "whatsApp image 2026-12-20 at 1.04.15 PM1.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 1.04.15 PM.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM1.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM.jpeg",
                     beforeDesc: "Scratches, peeling paint, and floor drag.",
                     afterDesc: "Refreshed finish and smooth closing."
                 }
@@ -350,8 +350,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: ترميم الحواف والدهان",
-                    beforeImg: "whatsApp image 2026-12-20 at 1.04.15 PM4.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 1.04.15 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM4.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM2.jpeg",
                     beforeDesc: "تآكل الحواف السفلية للباب.",
                     afterDesc: "ترميم وتشطيب متناسق."
                 }
@@ -368,8 +368,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Edge Restoration & Finish",
-                    beforeImg: "whatsApp image 2026-12-20 at 1.04.15 PM4.jpeg",
-                    afterImg: "whatsApp image 2026-12-20 at 1.04.15 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM4.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-20 at 1.04.15 PM2.jpeg",
                     beforeDesc: "Worn bottom door edge.",
                     afterDesc: "Restored and evenly finished."
                 }

@@ -129,8 +129,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: معالجة تسريب وصرف الحوض السفلي",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.05.50 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.05.51 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.05.50 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.05.51 PM2.jpeg",
                     beforeDesc: "تسريب مياه ورطوبة أسفل الحوض.",
                     afterDesc: "وصلات محكمة وصرف سليم بدون تسريب."
                 }
@@ -148,8 +148,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Under-Sink Leak & Drain Fix",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.05.50 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.05.51 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.05.50 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.05.51 PM2.jpeg",
                     beforeDesc: "Water leakage and moisture under the sink.",
                     afterDesc: "Sealed fittings and smooth drainage with no leaks."
                 }
@@ -174,8 +174,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تسليك وتأمين شبكة الصرف",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.06.59 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.06.59 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.06.59 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.06.59 PM2.jpeg",
                     beforeDesc: "بطء شديد وانسداد في مجرى الصرف.",
                     afterDesc: "انسيابية كاملة للمياه بعد التسليك."
                 }
@@ -192,8 +192,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Drainage Line Clearing & Check",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.06.59 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.06.59 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.06.59 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.06.59 PM2.jpeg",
                     beforeDesc: "Severe slow flow and blockage in the drain.",
                     afterDesc: "Full, smooth water flow after clearing."
                 }
@@ -218,8 +218,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تأسيس وتمديد مواسير التغذية والصرف",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.08.28 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.08.28 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.08.28 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.08.28 PM2.jpeg",
                     beforeDesc: "تأسيس قديم أو غير مكتمل للمخارج.",
                     afterDesc: "مواسير ومخارج موزعة بميول وضغط سليم."
                 }
@@ -236,8 +236,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Supply & Drainage Pipe Rough-In",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.08.28 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.08.28 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.08.28 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.08.28 PM2.jpeg",
                     beforeDesc: "Old or incomplete outlet rough-in.",
                     afterDesc: "Aligned pipes and outlets with proper slope and pressure."
                 }
@@ -262,8 +262,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تعديل مخارج المطبخ والأجهزة",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.10.00 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.10.00 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.10.00 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.10.00 PM2.jpeg",
                     beforeDesc: "مخارج غير متوافقة مع الأجهزة الجديدة.",
                     afterDesc: "مخارج محدثة ومثبتة بإحكام."
                 }
@@ -280,8 +280,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Kitchen & Appliance Outlet Update",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.10.00 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.10.00 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.10.00 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.10.00 PM2.jpeg",
                     beforeDesc: "Outlets misaligned with new appliances.",
                     afterDesc: "Updated, securely mounted outlets."
                 }
@@ -306,8 +306,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تركيب طقم حمام وخلاطات وأحواض",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.11.31 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.11.31 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.11.31 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.11.31 PM2.jpeg",
                     beforeDesc: "مخارج التأسيس قبل تركيب الأدوات الصحية.",
                     afterDesc: "تركيب متكامل ومختبر للمياه والضغط."
                 }
@@ -324,8 +324,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Bath Set, Mixers & Basin Installation",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.11.31 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.11.31 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.11.31 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.11.31 PM2.jpeg",
                     beforeDesc: "Rough-in outlets before fixture installation.",
                     afterDesc: "Complete installation tested for flow and pressure."
                 }
@@ -350,8 +350,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "نموذج 1: تركيب وتأمين سخان وخلاط المياه",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.12.35 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.12.35 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.12.35 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.12.35 PM2.jpeg",
                     beforeDesc: "وحدة قديمة أو غير مثبتة.",
                     afterDesc: "تركيب آمن ومستقر وتشغيل سليم."
                 }
@@ -368,8 +368,8 @@ const technicians = [
             portfolio: [
                 {
                     title: "Sample 1: Water Heater & Mixer Installation",
-                    beforeImg: "whatsApp image 2026-12-22 at 11.12.35 PM.jpeg",
-                    afterImg: "whatsApp image 2026-12-22 at 11.12.35 PM2.jpeg",
+                    beforeImg: "WhatsApp Image 2026-12-22 at 11.12.35 PM.jpeg",
+                    afterImg: "WhatsApp Image 2026-12-22 at 11.12.35 PM2.jpeg",
                     beforeDesc: "Old or unmounted unit.",
                     afterDesc: "Securely mounted and working properly."
                 }
