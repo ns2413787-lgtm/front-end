@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">قسم السباكة والأعمال الصحية | صيانة تك</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="category_details_sbaka.css">
+</head>
+<body class="plumbing-page light-theme">
+
+    <!-- Navbar -->
+    <header class="navbar" id="top">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html" id="brandHomeLink">
+                    <div class="logo-icon"><i class="fa-solid fa-wrench"></i></div>
+                    <div class="brand-text-wrap">
+                        <span class="brand-text" data-i18n="brandName">صيانة تك</span>
+                        <span class="nav-section-name" data-i18n="navSectionName">قسم السباكة والأعمال الصحية</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="nav-right-group">
+                <button type="button" class="theme-toggle-btn" id="langToggleBtn" aria-label="تبديل اللغة">
+                    <span id="langLabel">EN</span>
+                    <i class="fa-solid fa-globe"></i>
+                </button>
+                <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="تبديل الوضع الليلي والنهاري">
+                    <span id="themeLabel">Dark Mode</span>
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي للقسم -->
+    <div id="categoryContentWrap">
+        <!-- Hero Banner -->
+        <section class="section-hero">
+            <div class="container hero-inner">
+                <p class="hero-subtitle" data-i18n="heroBadge">قسم السباكة والأعمال الصحية التخصصي</p>
+                <h1 class="gradient-text" data-i18n="heroTitle">أعمال السباكة والصرف والأدوات الصحية بدقة عالية</h1>
+                <p class="hero-desc" data-i18n="heroDesc">اختر نوع الخدمة والعطل، واطلع على شغل الفنيين والسباكين المعتمدين واحجز الموعد المناسب لك.</p>
+            </div>
+        </section>
+
+        <!-- 1. نوع الخدمة / التخصص الفرعي -->
+        <section class="container sub-categories">
+            <div class="section-header">
+                <span class="step-num">01</span>
+                <h2 data-i18n="step1Title">اختر مجال السباكة والأعمال الصحية</h2>
+            </div>
+            <div class="grid-options" id="deviceOptions">
+                <div class="option-card active" data-device="leaks_drainage">
+                    <div class="card-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+                    <h3 data-i18n="devLeaksTitle">إصلاح التسريبات وتسليك الصرف</h3>
+                    <p data-i18n="devLeaksDesc">تسريب المياه، انسداد الأحواض والبيارات، ومحابس الدفن</p>
+                </div>
+                <div class="option-card" data-device="plumbing_roughin">
+                    <div class="card-icon"><i class="fa-solid fa-pipe-valve"></i></div>
+                    <h3 data-i18n="devRoughinTitle">تأسيس مواسير تغذية وصرف</h3>
+                    <p data-i18n="devRoughinDesc">تأسيس حمامات ومطابخ، مواسير PPR وPVC، واختبار ضغط</p>
+                </div>
+                <div class="option-card" data-device="sanitary_fixtures">
+                    <div class="card-icon"><i class="fa-solid fa-shower"></i></div>
+                    <h3 data-i18n="devFixturesTitle">تركيب وصيانة الأدوات الصحية</h3>
+                    <p data-i18n="devFixturesDesc">خلاطات، أطقم حمام، أحواض، سخانات، وكبائن شاور</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. نوع العطل أو الخدمة -->
+        <section class="container fault-selector">
+            <div class="section-header">
+                <span class="step-num">02</span>
+                <h2 data-i18n="step2Title">حدد العطل أو الخدمة المطلوبة</h2>
+            </div>
+            <div class="fault-chips" id="faultChips">
+                <button type="button" class="chip active" data-fault="water_leak">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span data-i18n="faultWaterLeak">تسريب مياه أو رطوبة</span>
+                </button>
+                <button type="button" class="chip" data-fault="drain_clog">
+                    <i class="fa-solid fa-water"></i>
+                    <span data-i18n="faultDrainClog">تسليك حوض أو صرف أو بيارة</span>
+                </button>
+                <button type="button" class="chip" data-fault="mixers_valves">
+                    <i class="fa-solid fa-faucet"></i>
+                    <span data-i18n="faultMixersValves">تركيب أو إصلاح خلاط ومحبس</span>
+                </button>
+                <button type="button" class="chip" data-fault="plumbing_setup">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <span data-i18n="faultPlumbingSetup">تأسيس سباكة وتعديل مواسير</span>
+                </button>
+                <button type="button" class="chip" data-fault="sanitary_install">
+                    <i class="fa-solid fa-bath"></i>
+                    <span data-i18n="faultSanitaryInstall">تركيب أطقم صحية وسخانات</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. قائمة الفنيين -->
+        <section class="container tech-selection">
+            <div class="section-header">
+                <span class="step-num">03</span>
+                <h2 data-i18n="step3Title">اختر الفني واطلع على أعماله ومواعيده</h2>
+            </div>
+            <div class="tech-grid" id="techGrid"></div>
+        </section>
+    </div>
+
+    <!-- 4. صفحة تفاصيل الفني كاملة الشاشة -->
+    <section id="techDetailsPage" class="tech-fullscreen-page">
+        <div class="fullscreen-inner">
+
+            <div class="modal-top-bar">
+                <button type="button" class="close-btn" id="closeTechModal">
+                    <i class="fa-solid fa-arrow-right" id="backArrowIcon"></i>
+                    <span data-i18n="backToList">الرجوع لقائمة الفنيين</span>
+                </button>
+                <span class="modal-badge">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span data-i18n="certifiedBadge">ملف فني معتمد</span>
+                </span>
+            </div>
+
+            <div class="modal-profile-header" id="techDetailsTop">
+                <div class="modal-avatar-large">
+                    <img id="modalTechImage" src="" alt="صورة الفني" onerror="this.style.display='none'; document.getElementById('modalAvatarFallback').style.display='flex';">
+                    <div id="modalAvatarFallback" class="avatar-fallback"><i class="fa-solid fa-user-gear"></i></div>
+                </div>
+
+                <div class="modal-tech-details">
+                    <h2 id="modalTechName"></h2>
+                    <p class="modal-tech-title" id="modalTechSpec"></p>
+                    <div class="rating-stars" id="modalTechRating"></div>
+
+                    <div class="tech-info-grid">
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span data-i18n="phoneLabel">رقم التليفون:</span>
+                                <strong id="modalTechPhone" dir="ltr"></strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <span data-i18n="locationLabel">المنطقة ونطاق الخدمة:</span>
+                                <strong id="modalTechLocation"></strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-body-layout">
+                <div class="modal-main-column">
+                    <div class="modal-section-box">
+                        <h3><i class="fa-solid fa-user-check"></i> <span data-i18n="bioHeading">نبذة عن الفني</span></h3>
+                        <p id="modalTechBio" class="tech-bio-text"></p>
+                    </div>
+
+                    <div class="modal-section-box">
+                        <h3><i class="fa-solid fa-images"></i> <span data-i18n="baHeading">نماذج من أعمال الفني (قبل وبعد الصيانة)</span></h3>
+                        <div class="before-after-grid" id="modalBeforeAfterGrid"></div>
+                    </div>
+
+                    <div class="modal-section-box">
+                        <h3><i class="fa-solid fa-comments"></i> <span data-i18n="reviewsHeading">تقييمات العملاء</span></h3>
+                        <div id="modalReviewsList" class="reviews-list"></div>
+                    </div>
+                </div>
+
+                <div class="modal-side-column" id="techBookingBox">
+                    <div class="booking-sticky-card">
+                        <h3><i class="fa-solid fa-calendar-days"></i> <span data-i18n="bookingHeading">حجز موعد الزيارة</span></h3>
+                        <p id="modalServiceSummary" class="service-summary-tag"></p>
+
+                        <label class="schedule-label" data-i18n="selectDayLabel">اختر اليوم المناسب:</label>
+                        <div class="date-picker-grid" id="modalDateGrid">
+                            <button type="button" class="date-chip active" data-day="sat"><strong data-i18n="daySat">السبت</strong></button>
+                            <button type="button" class="date-chip" data-day="sun"><strong data-i18n="daySun">الأحد</strong></button>
+                            <button type="button" class="date-chip" data-day="mon"><strong data-i18n="dayMon">الاثنين</strong></button>
+                            <button type="button" class="date-chip" data-day="tue"><strong data-i18n="dayTue">الثلاثاء</strong></button>
+                            <button type="button" class="date-chip" data-day="wed"><strong data-i18n="dayWed">الأربعاء</strong></button>
+                            <button type="button" class="date-chip" data-day="thu"><strong data-i18n="dayThu">الخميس</strong></button>
+                            <button type="button" class="date-chip" data-day="fri"><strong data-i18n="dayFri">الجمعة</strong></button>
+                        </div>
+
+                        <label class="schedule-label" data-i18n="selectTimeLabel">اختر توقيت الزيارة:</label>
+                        <div class="time-picker-grid" id="modalTimeGrid">
+                            <button type="button" class="time-chip active" data-time="10:00 AM - 12:00 PM" data-i18n="time1">10:00 ص - 12:00 ظ</button>
+                            <button type="button" class="time-chip" data-time="01:00 PM - 03:00 PM" data-i18n="time2">01:00 ظ - 03:00 ع</button>
+                            <button type="button" class="time-chip" data-time="04:00 PM - 06:00 PM" data-i18n="time3">04:00 ع - 06:00 م</button>
+                            <button type="button" class="time-chip" data-time="07:00 PM - 09:00 PM" data-i18n="time4">07:00 م - 09:00 م</button>
+                        </div>
+
+                        <button type="button" class="btn-creative-action btn-full-modal" id="confirmTechBooking">
+                            <span data-i18n="confirmBookingBtn">تأكيد حجز الموعد مع الفني</span>
+                            <i class="fa-solid fa-circle-check"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="category_details_sbaka.js"></script>
+</body>
+</html>
